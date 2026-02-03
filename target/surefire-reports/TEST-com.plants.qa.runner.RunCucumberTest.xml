@@ -1,0 +1,1326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.plants.qa.runner.RunCucumberTest" time="83.441" tests="23" errors="13" skipped="0" failures="3">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\User\Desktop\QA Assignment\seranity\target\test-classes;C:\Users\User\Desktop\QA Assignment\seranity\target\classes;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-core\4.1.0\serenity-core-4.1.0.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-model\4.1.0\serenity-model-4.1.0.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-text\1.11.0\commons-text-1.11.0.jar;C:\Users\User\.m2\repository\commons-net\commons-net\3.10.0\commons-net-3.10.0.jar;C:\Users\User\.m2\repository\com\google\guava\guava\32.1.3-jre\guava-32.1.3-jre.jar;C:\Users\User\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\User\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\User\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\User\.m2\repository\org\checkerframework\checker-qual\3.37.0\checker-qual-3.37.0.jar;C:\Users\User\.m2\repository\com\google\errorprone\error_prone_annotations\2.21.1\error_prone_annotations-2.21.1.jar;C:\Users\User\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\User\.m2\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;C:\Users\User\.m2\repository\org\jsoup\jsoup\1.15.4\jsoup-1.15.4.jar;C:\Users\User\.m2\repository\com\thoughtworks\xstream\xstream\1.4.20\xstream-1.4.20.jar;C:\Users\User\.m2\repository\io\github\x-stream\mxparser\1.2.2\mxparser-1.2.2.jar;C:\Users\User\.m2\repository\xmlpull\xmlpull\1.1.3.1\xmlpull-1.1.3.1.jar;C:\Users\User\.m2\repository\com\typesafe\config\1.4.3\config-1.4.3.jar;C:\Users\User\.m2\repository\org\imgscalr\imgscalr-lib\4.2\imgscalr-lib-4.2.jar;C:\Users\User\.m2\repository\org\awaitility\awaitility\4.2.0\awaitility-4.2.0.jar;C:\Users\User\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\User\.m2\repository\io\github\classgraph\classgraph\4.8.157\classgraph-4.8.157.jar;C:\Users\User\.m2\repository\com\github\ben-manes\caffeine\caffeine\2.9.2\caffeine-2.9.2.jar;C:\Users\User\.m2\repository\org\ehcache\ehcache\3.10.8\ehcache-3.10.8.jar;C:\Users\User\.m2\repository\javax\cache\cache-api\1.1.0\cache-api-1.1.0.jar;C:\Users\User\.m2\repository\net\sourceforge\jexcelapi\jxl\2.6.12\jxl-2.6.12.jar;C:\Users\User\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.10\byte-buddy-agent-1.14.10.jar;C:\Users\User\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-all\0.64.8\flexmark-all-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark\0.64.8\flexmark-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-abbreviation\0.64.8\flexmark-ext-abbreviation-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-admonition\0.64.8\flexmark-ext-admonition-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-anchorlink\0.64.8\flexmark-ext-anchorlink-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-aside\0.64.8\flexmark-ext-aside-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-attributes\0.64.8\flexmark-ext-attributes-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-autolink\0.64.8\flexmark-ext-autolink-0.64.8.jar;C:\Users\User\.m2\repository\org\nibor\autolink\autolink\0.6.0\autolink-0.6.0.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-definition\0.64.8\flexmark-ext-definition-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-emoji\0.64.8\flexmark-ext-emoji-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-enumerated-reference\0.64.8\flexmark-ext-enumerated-reference-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-escaped-character\0.64.8\flexmark-ext-escaped-character-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-footnotes\0.64.8\flexmark-ext-footnotes-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-gfm-issues\0.64.8\flexmark-ext-gfm-issues-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-gfm-strikethrough\0.64.8\flexmark-ext-gfm-strikethrough-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-gfm-tasklist\0.64.8\flexmark-ext-gfm-tasklist-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-gfm-users\0.64.8\flexmark-ext-gfm-users-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-gitlab\0.64.8\flexmark-ext-gitlab-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-jekyll-front-matter\0.64.8\flexmark-ext-jekyll-front-matter-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-jekyll-tag\0.64.8\flexmark-ext-jekyll-tag-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-media-tags\0.64.8\flexmark-ext-media-tags-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-macros\0.64.8\flexmark-ext-macros-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-ins\0.64.8\flexmark-ext-ins-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-xwiki-macros\0.64.8\flexmark-ext-xwiki-macros-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-superscript\0.64.8\flexmark-ext-superscript-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-toc\0.64.8\flexmark-ext-toc-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-typographic\0.64.8\flexmark-ext-typographic-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-wikilink\0.64.8\flexmark-ext-wikilink-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-yaml-front-matter\0.64.8\flexmark-ext-yaml-front-matter-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-youtube-embedded\0.64.8\flexmark-ext-youtube-embedded-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-html2md-converter\0.64.8\flexmark-html2md-converter-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-jira-converter\0.64.8\flexmark-jira-converter-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-pdf-converter\0.64.8\flexmark-pdf-converter-0.64.8.jar;C:\Users\User\.m2\repository\com\openhtmltopdf\openhtmltopdf-core\1.0.10\openhtmltopdf-core-1.0.10.jar;C:\Users\User\.m2\repository\com\openhtmltopdf\openhtmltopdf-pdfbox\1.0.10\openhtmltopdf-pdfbox-1.0.10.jar;C:\Users\User\.m2\repository\org\apache\pdfbox\pdfbox\2.0.24\pdfbox-2.0.24.jar;C:\Users\User\.m2\repository\org\apache\pdfbox\fontbox\2.0.24\fontbox-2.0.24.jar;C:\Users\User\.m2\repository\org\apache\pdfbox\xmpbox\2.0.24\xmpbox-2.0.24.jar;C:\Users\User\.m2\repository\de\rototor\pdfbox\graphics2d\0.32\graphics2d-0.32.jar;C:\Users\User\.m2\repository\com\openhtmltopdf\openhtmltopdf-rtl-support\1.0.10\openhtmltopdf-rtl-support-1.0.10.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-profile-pegdown\0.64.8\flexmark-profile-pegdown-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-ast\0.64.8\flexmark-util-ast-0.64.8.jar;C:\Users\User\.m2\repository\org\jetbrains\annotations\24.0.1\annotations-24.0.1.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-builder\0.64.8\flexmark-util-builder-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-collection\0.64.8\flexmark-util-collection-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-data\0.64.8\flexmark-util-data-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-dependency\0.64.8\flexmark-util-dependency-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-format\0.64.8\flexmark-util-format-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-html\0.64.8\flexmark-util-html-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-misc\0.64.8\flexmark-util-misc-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-options\0.64.8\flexmark-util-options-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-sequence\0.64.8\flexmark-util-sequence-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-visitor\0.64.8\flexmark-util-visitor-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-youtrack-converter\0.64.8\flexmark-youtrack-converter-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-resizable-image\0.64.8\flexmark-ext-resizable-image-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-tables\0.64.8\flexmark-ext-tables-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util\0.64.8\flexmark-util-0.64.8.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-reports\4.1.0\serenity-reports-4.1.0.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-stats\4.1.0\serenity-stats-4.1.0.jar;C:\Users\User\.m2\repository\org\jetbrains\kotlin\kotlin-stdlib\1.9.0\kotlin-stdlib-1.9.0.jar;C:\Users\User\.m2\repository\org\jetbrains\kotlin\kotlin-stdlib-common\1.9.0\kotlin-stdlib-common-1.9.0.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-reports-configuration\4.1.0\serenity-reports-configuration-4.1.0.jar;C:\Users\User\.m2\repository\com\ibm\icu\icu4j\72.1\icu4j-72.1.jar;C:\Users\User\.m2\repository\es\nitaur\markdown\txtmark\0.16\txtmark-0.16.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-report-resources\4.1.0\serenity-report-resources-4.1.0.jar;C:\Users\User\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.16.0\jackson-core-2.16.0.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.16.0\jackson-databind-2.16.0.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.16.0\jackson-annotations-2.16.0.jar;C:\Users\User\.m2\repository\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;C:\Users\User\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\User\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\User\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\User\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-java\4.16.1\selenium-java-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v118\4.16.1\selenium-devtools-v118-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v119\4.16.1\selenium-devtools-v119-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v120\4.16.1\selenium-devtools-v120-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.16.1\selenium-devtools-v85-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.16.1\selenium-remote-driver-4.16.1.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-api\1.28.0\opentelemetry-api-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-context\1.28.0\opentelemetry-context-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.28.0\opentelemetry-exporter-logging-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.28.0\opentelemetry-sdk-metrics-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.28.0-alpha\opentelemetry-extension-incubator-1.28.0-alpha.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.28.0\opentelemetry-sdk-logs-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.28.0\opentelemetry-sdk-common-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.28.0\opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.28.0\opentelemetry-sdk-extension-autoconfigure-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.28.0-alpha\opentelemetry-api-events-1.28.0-alpha.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.28.0\opentelemetry-sdk-trace-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.28.0\opentelemetry-sdk-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-os\4.16.1\selenium-os-4.16.1.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.16.1\selenium-safari-driver-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-api\4.16.1\selenium-api-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-support\4.16.1\selenium-support-4.16.1.jar;C:\Users\User\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-json\4.16.1\selenium-json-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.16.1\selenium-chrome-driver-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.16.1\selenium-chromium-driver-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.16.1\selenium-manager-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.16.1\selenium-firefox-driver-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-http\4.16.1\selenium-http-4.16.1.jar;C:\Users\User\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.16.1\selenium-edge-driver-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.16.1\selenium-ie-driver-4.16.1.jar;C:\Users\User\.m2\repository\org\htmlunit\htmlunit\3.9.0\htmlunit-3.9.0.jar;C:\Users\User\.m2\repository\org\htmlunit\htmlunit-core-js\3.9.0\htmlunit-core-js-3.9.0.jar;C:\Users\User\.m2\repository\org\htmlunit\neko-htmlunit\3.9.0\neko-htmlunit-3.9.0.jar;C:\Users\User\.m2\repository\org\htmlunit\htmlunit-cssparser\3.9.0\htmlunit-cssparser-3.9.0.jar;C:\Users\User\.m2\repository\org\htmlunit\htmlunit-xpath\3.9.0\htmlunit-xpath-3.9.0.jar;C:\Users\User\.m2\repository\org\htmlunit\htmlunit-csp\3.9.0\htmlunit-csp-3.9.0.jar;C:\Users\User\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\websocket\websocket-client\9.4.53.v20231009\websocket-client-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\jetty-client\9.4.53.v20231009\jetty-client-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\jetty-http\9.4.53.v20231009\jetty-http-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\jetty-util\9.4.53.v20231009\jetty-util-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\jetty-io\9.4.53.v20231009\jetty-io-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\websocket\websocket-common\9.4.53.v20231009\websocket-common-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\websocket\websocket-api\9.4.53.v20231009\websocket-api-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\htmlunit3-driver\4.16.0\htmlunit3-driver-4.16.0.jar;C:\Users\User\.m2\repository\io\appium\java-client\9.0.0\java-client-9.0.0.jar;C:\Users\User\.m2\repository\org\apache\groovy\groovy\4.0.13\groovy-4.0.13.jar;C:\Users\User\.m2\repository\net\sf\opencsv\opencsv\2.1\opencsv-2.1.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-compress\1.25.0\commons-compress-1.25.0.jar;C:\Users\User\.m2\repository\org\fluentlenium\fluentlenium-core\0.10.2\fluentlenium-core-0.10.2.jar;C:\Users\User\.m2\repository\com\jhlabs\filters\2.0.235\filters-2.0.235.jar;C:\Users\User\.m2\repository\com\paulhammant\ngwebdriver\1.1.6\ngwebdriver-1.1.6.jar;C:\Users\User\.m2\repository\joda-time\joda-time\2.12.5\joda-time-2.12.5.jar;C:\Users\User\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\User\.m2\repository\com\google\jimfs\jimfs\1.3.0\jimfs-1.3.0.jar;C:\Users\User\.m2\repository\org\mockito\mockito-core\3.3.3\mockito-core-3.3.3.jar;C:\Users\User\.m2\repository\javax\xml\bind\jaxb-api\2.3.1\jaxb-api-2.3.1.jar;C:\Users\User\.m2\repository\javax\activation\javax.activation-api\1.2.0\javax.activation-api-1.2.0.jar;C:\Users\User\.m2\repository\com\sun\xml\bind\jaxb-core\2.3.0.1\jaxb-core-2.3.0.1.jar;C:\Users\User\.m2\repository\com\sun\xml\bind\jaxb-impl\2.3.3\jaxb-impl-2.3.3.jar;C:\Users\User\.m2\repository\com\sun\activation\jakarta.activation\1.2.2\jakarta.activation-1.2.2.jar;C:\Users\User\.m2\repository\javax\activation\activation\1.1.1\activation-1.1.1.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-junit\4.1.0\serenity-junit-4.1.0.jar;C:\Users\User\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\User\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.0\jakarta.xml.bind-api-4.0.0.jar;C:\Users\User\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.0\jakarta.activation-api-2.1.0.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-screenplay\4.1.0\serenity-screenplay-4.1.0.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-screenplay-webdriver\4.1.0\serenity-screenplay-webdriver-4.1.0.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-cucumber\4.1.0\serenity-cucumber-4.1.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-core\7.15.0\cucumber-core-7.15.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-gherkin\7.15.0\cucumber-gherkin-7.15.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.15.0\cucumber-gherkin-messages-7.15.0.jar;C:\Users\User\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\User\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\User\.m2\repository\io\cucumber\tag-expressions\6.0.0\tag-expressions-6.0.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-expressions\17.0.1\cucumber-expressions-17.0.1.jar;C:\Users\User\.m2\repository\io\cucumber\datatable\7.15.0\datatable-7.15.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-plugin\7.15.0\cucumber-plugin-7.15.0.jar;C:\Users\User\.m2\repository\io\cucumber\docstring\7.15.0\docstring-7.15.0.jar;C:\Users\User\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\User\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\User\.m2\repository\io\cucumber\ci-environment\10.0.0\ci-environment-10.0.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-junit\7.15.0\cucumber-junit-7.15.0.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-csv\1.5\commons-csv-1.5.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-rest-assured\4.1.0\serenity-rest-assured-4.1.0.jar;C:\Users\User\.m2\repository\org\apache\groovy\groovy-json\4.0.13\groovy-json-4.0.13.jar;C:\Users\User\.m2\repository\org\apache\groovy\groovy-xml\4.0.13\groovy-xml-4.0.13.jar;C:\Users\User\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-java\7.18.0\cucumber-java-7.18.0.jar;C:\Users\User\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.18.0\cucumber-junit-platform-engine-7.18.0.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-suite\1.10.2\junit-platform-suite-1.10.2.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.2\junit-platform-suite-api-1.10.2.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.2\junit-platform-suite-engine-1.10.2.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.2\junit-platform-suite-commons-1.10.2.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.2\junit-platform-launcher-1.10.2.jar;C:\Users\User\.m2\repository\io\rest-assured\rest-assured\5.4.0\rest-assured-5.4.0.jar;C:\Users\User\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\User\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\User\.m2\repository\io\rest-assured\xml-path\5.4.0\xml-path-5.4.0.jar;C:\Users\User\.m2\repository\io\rest-assured\json-path\5.4.0\json-path-5.4.0.jar;C:\Users\User\.m2\repository\io\rest-assured\rest-assured-common\5.4.0\rest-assured-common-5.4.0.jar;C:\Users\User\.m2\repository\org\assertj\assertj-core\3.25.3\assertj-core-3.25.3.jar;C:\Users\User\.m2\repository\net\bytebuddy\byte-buddy\1.14.11\byte-buddy-1.14.11.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Colombo"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\User\AppData\Local\Temp\surefire17290544583531344999\surefirebooter-20260203233713114_3.jar C:\Users\User\AppData\Local\Temp\surefire17290544583531344999 2026-02-03T23-37-12_851-jvmRun1 surefire-20260203233713114_1tmp surefire_0-20260203233713114_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\User\Desktop\QA Assignment\seranity\target\test-classes;C:\Users\User\Desktop\QA Assignment\seranity\target\classes;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-core\4.1.0\serenity-core-4.1.0.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-model\4.1.0\serenity-model-4.1.0.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-text\1.11.0\commons-text-1.11.0.jar;C:\Users\User\.m2\repository\commons-net\commons-net\3.10.0\commons-net-3.10.0.jar;C:\Users\User\.m2\repository\com\google\guava\guava\32.1.3-jre\guava-32.1.3-jre.jar;C:\Users\User\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\User\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\User\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\User\.m2\repository\org\checkerframework\checker-qual\3.37.0\checker-qual-3.37.0.jar;C:\Users\User\.m2\repository\com\google\errorprone\error_prone_annotations\2.21.1\error_prone_annotations-2.21.1.jar;C:\Users\User\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\User\.m2\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar;C:\Users\User\.m2\repository\org\jsoup\jsoup\1.15.4\jsoup-1.15.4.jar;C:\Users\User\.m2\repository\com\thoughtworks\xstream\xstream\1.4.20\xstream-1.4.20.jar;C:\Users\User\.m2\repository\io\github\x-stream\mxparser\1.2.2\mxparser-1.2.2.jar;C:\Users\User\.m2\repository\xmlpull\xmlpull\1.1.3.1\xmlpull-1.1.3.1.jar;C:\Users\User\.m2\repository\com\typesafe\config\1.4.3\config-1.4.3.jar;C:\Users\User\.m2\repository\org\imgscalr\imgscalr-lib\4.2\imgscalr-lib-4.2.jar;C:\Users\User\.m2\repository\org\awaitility\awaitility\4.2.0\awaitility-4.2.0.jar;C:\Users\User\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\User\.m2\repository\io\github\classgraph\classgraph\4.8.157\classgraph-4.8.157.jar;C:\Users\User\.m2\repository\com\github\ben-manes\caffeine\caffeine\2.9.2\caffeine-2.9.2.jar;C:\Users\User\.m2\repository\org\ehcache\ehcache\3.10.8\ehcache-3.10.8.jar;C:\Users\User\.m2\repository\javax\cache\cache-api\1.1.0\cache-api-1.1.0.jar;C:\Users\User\.m2\repository\net\sourceforge\jexcelapi\jxl\2.6.12\jxl-2.6.12.jar;C:\Users\User\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.10\byte-buddy-agent-1.14.10.jar;C:\Users\User\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-all\0.64.8\flexmark-all-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark\0.64.8\flexmark-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-abbreviation\0.64.8\flexmark-ext-abbreviation-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-admonition\0.64.8\flexmark-ext-admonition-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-anchorlink\0.64.8\flexmark-ext-anchorlink-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-aside\0.64.8\flexmark-ext-aside-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-attributes\0.64.8\flexmark-ext-attributes-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-autolink\0.64.8\flexmark-ext-autolink-0.64.8.jar;C:\Users\User\.m2\repository\org\nibor\autolink\autolink\0.6.0\autolink-0.6.0.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-definition\0.64.8\flexmark-ext-definition-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-emoji\0.64.8\flexmark-ext-emoji-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-enumerated-reference\0.64.8\flexmark-ext-enumerated-reference-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-escaped-character\0.64.8\flexmark-ext-escaped-character-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-footnotes\0.64.8\flexmark-ext-footnotes-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-gfm-issues\0.64.8\flexmark-ext-gfm-issues-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-gfm-strikethrough\0.64.8\flexmark-ext-gfm-strikethrough-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-gfm-tasklist\0.64.8\flexmark-ext-gfm-tasklist-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-gfm-users\0.64.8\flexmark-ext-gfm-users-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-gitlab\0.64.8\flexmark-ext-gitlab-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-jekyll-front-matter\0.64.8\flexmark-ext-jekyll-front-matter-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-jekyll-tag\0.64.8\flexmark-ext-jekyll-tag-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-media-tags\0.64.8\flexmark-ext-media-tags-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-macros\0.64.8\flexmark-ext-macros-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-ins\0.64.8\flexmark-ext-ins-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-xwiki-macros\0.64.8\flexmark-ext-xwiki-macros-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-superscript\0.64.8\flexmark-ext-superscript-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-toc\0.64.8\flexmark-ext-toc-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-typographic\0.64.8\flexmark-ext-typographic-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-wikilink\0.64.8\flexmark-ext-wikilink-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-yaml-front-matter\0.64.8\flexmark-ext-yaml-front-matter-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-youtube-embedded\0.64.8\flexmark-ext-youtube-embedded-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-html2md-converter\0.64.8\flexmark-html2md-converter-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-jira-converter\0.64.8\flexmark-jira-converter-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-pdf-converter\0.64.8\flexmark-pdf-converter-0.64.8.jar;C:\Users\User\.m2\repository\com\openhtmltopdf\openhtmltopdf-core\1.0.10\openhtmltopdf-core-1.0.10.jar;C:\Users\User\.m2\repository\com\openhtmltopdf\openhtmltopdf-pdfbox\1.0.10\openhtmltopdf-pdfbox-1.0.10.jar;C:\Users\User\.m2\repository\org\apache\pdfbox\pdfbox\2.0.24\pdfbox-2.0.24.jar;C:\Users\User\.m2\repository\org\apache\pdfbox\fontbox\2.0.24\fontbox-2.0.24.jar;C:\Users\User\.m2\repository\org\apache\pdfbox\xmpbox\2.0.24\xmpbox-2.0.24.jar;C:\Users\User\.m2\repository\de\rototor\pdfbox\graphics2d\0.32\graphics2d-0.32.jar;C:\Users\User\.m2\repository\com\openhtmltopdf\openhtmltopdf-rtl-support\1.0.10\openhtmltopdf-rtl-support-1.0.10.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-profile-pegdown\0.64.8\flexmark-profile-pegdown-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-ast\0.64.8\flexmark-util-ast-0.64.8.jar;C:\Users\User\.m2\repository\org\jetbrains\annotations\24.0.1\annotations-24.0.1.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-builder\0.64.8\flexmark-util-builder-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-collection\0.64.8\flexmark-util-collection-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-data\0.64.8\flexmark-util-data-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-dependency\0.64.8\flexmark-util-dependency-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-format\0.64.8\flexmark-util-format-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-html\0.64.8\flexmark-util-html-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-misc\0.64.8\flexmark-util-misc-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-options\0.64.8\flexmark-util-options-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-sequence\0.64.8\flexmark-util-sequence-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util-visitor\0.64.8\flexmark-util-visitor-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-youtrack-converter\0.64.8\flexmark-youtrack-converter-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-resizable-image\0.64.8\flexmark-ext-resizable-image-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-ext-tables\0.64.8\flexmark-ext-tables-0.64.8.jar;C:\Users\User\.m2\repository\com\vladsch\flexmark\flexmark-util\0.64.8\flexmark-util-0.64.8.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-reports\4.1.0\serenity-reports-4.1.0.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-stats\4.1.0\serenity-stats-4.1.0.jar;C:\Users\User\.m2\repository\org\jetbrains\kotlin\kotlin-stdlib\1.9.0\kotlin-stdlib-1.9.0.jar;C:\Users\User\.m2\repository\org\jetbrains\kotlin\kotlin-stdlib-common\1.9.0\kotlin-stdlib-common-1.9.0.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-reports-configuration\4.1.0\serenity-reports-configuration-4.1.0.jar;C:\Users\User\.m2\repository\com\ibm\icu\icu4j\72.1\icu4j-72.1.jar;C:\Users\User\.m2\repository\es\nitaur\markdown\txtmark\0.16\txtmark-0.16.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-report-resources\4.1.0\serenity-report-resources-4.1.0.jar;C:\Users\User\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.16.0\jackson-core-2.16.0.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.16.0\jackson-databind-2.16.0.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.16.0\jackson-annotations-2.16.0.jar;C:\Users\User\.m2\repository\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;C:\Users\User\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\User\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\User\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\User\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-java\4.16.1\selenium-java-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v118\4.16.1\selenium-devtools-v118-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v119\4.16.1\selenium-devtools-v119-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v120\4.16.1\selenium-devtools-v120-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.16.1\selenium-devtools-v85-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.16.1\selenium-remote-driver-4.16.1.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-api\1.28.0\opentelemetry-api-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-context\1.28.0\opentelemetry-context-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.28.0\opentelemetry-exporter-logging-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.28.0\opentelemetry-sdk-metrics-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.28.0-alpha\opentelemetry-extension-incubator-1.28.0-alpha.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.28.0\opentelemetry-sdk-logs-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.28.0\opentelemetry-sdk-common-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.28.0\opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.28.0\opentelemetry-sdk-extension-autoconfigure-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.28.0-alpha\opentelemetry-api-events-1.28.0-alpha.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.28.0\opentelemetry-sdk-trace-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.28.0\opentelemetry-sdk-1.28.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-os\4.16.1\selenium-os-4.16.1.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.16.1\selenium-safari-driver-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-api\4.16.1\selenium-api-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-support\4.16.1\selenium-support-4.16.1.jar;C:\Users\User\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-json\4.16.1\selenium-json-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.16.1\selenium-chrome-driver-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.16.1\selenium-chromium-driver-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.16.1\selenium-manager-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.16.1\selenium-firefox-driver-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-http\4.16.1\selenium-http-4.16.1.jar;C:\Users\User\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.16.1\selenium-edge-driver-4.16.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.16.1\selenium-ie-driver-4.16.1.jar;C:\Users\User\.m2\repository\org\htmlunit\htmlunit\3.9.0\htmlunit-3.9.0.jar;C:\Users\User\.m2\repository\org\htmlunit\htmlunit-core-js\3.9.0\htmlunit-core-js-3.9.0.jar;C:\Users\User\.m2\repository\org\htmlunit\neko-htmlunit\3.9.0\neko-htmlunit-3.9.0.jar;C:\Users\User\.m2\repository\org\htmlunit\htmlunit-cssparser\3.9.0\htmlunit-cssparser-3.9.0.jar;C:\Users\User\.m2\repository\org\htmlunit\htmlunit-xpath\3.9.0\htmlunit-xpath-3.9.0.jar;C:\Users\User\.m2\repository\org\htmlunit\htmlunit-csp\3.9.0\htmlunit-csp-3.9.0.jar;C:\Users\User\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\websocket\websocket-client\9.4.53.v20231009\websocket-client-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\jetty-client\9.4.53.v20231009\jetty-client-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\jetty-http\9.4.53.v20231009\jetty-http-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\jetty-util\9.4.53.v20231009\jetty-util-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\jetty-io\9.4.53.v20231009\jetty-io-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\websocket\websocket-common\9.4.53.v20231009\websocket-common-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\eclipse\jetty\websocket\websocket-api\9.4.53.v20231009\websocket-api-9.4.53.v20231009.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\htmlunit3-driver\4.16.0\htmlunit3-driver-4.16.0.jar;C:\Users\User\.m2\repository\io\appium\java-client\9.0.0\java-client-9.0.0.jar;C:\Users\User\.m2\repository\org\apache\groovy\groovy\4.0.13\groovy-4.0.13.jar;C:\Users\User\.m2\repository\net\sf\opencsv\opencsv\2.1\opencsv-2.1.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-compress\1.25.0\commons-compress-1.25.0.jar;C:\Users\User\.m2\repository\org\fluentlenium\fluentlenium-core\0.10.2\fluentlenium-core-0.10.2.jar;C:\Users\User\.m2\repository\com\jhlabs\filters\2.0.235\filters-2.0.235.jar;C:\Users\User\.m2\repository\com\paulhammant\ngwebdriver\1.1.6\ngwebdriver-1.1.6.jar;C:\Users\User\.m2\repository\joda-time\joda-time\2.12.5\joda-time-2.12.5.jar;C:\Users\User\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\User\.m2\repository\com\google\jimfs\jimfs\1.3.0\jimfs-1.3.0.jar;C:\Users\User\.m2\repository\org\mockito\mockito-core\3.3.3\mockito-core-3.3.3.jar;C:\Users\User\.m2\repository\javax\xml\bind\jaxb-api\2.3.1\jaxb-api-2.3.1.jar;C:\Users\User\.m2\repository\javax\activation\javax.activation-api\1.2.0\javax.activation-api-1.2.0.jar;C:\Users\User\.m2\repository\com\sun\xml\bind\jaxb-core\2.3.0.1\jaxb-core-2.3.0.1.jar;C:\Users\User\.m2\repository\com\sun\xml\bind\jaxb-impl\2.3.3\jaxb-impl-2.3.3.jar;C:\Users\User\.m2\repository\com\sun\activation\jakarta.activation\1.2.2\jakarta.activation-1.2.2.jar;C:\Users\User\.m2\repository\javax\activation\activation\1.1.1\activation-1.1.1.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-junit\4.1.0\serenity-junit-4.1.0.jar;C:\Users\User\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\User\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.0\jakarta.xml.bind-api-4.0.0.jar;C:\Users\User\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.0\jakarta.activation-api-2.1.0.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-screenplay\4.1.0\serenity-screenplay-4.1.0.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-screenplay-webdriver\4.1.0\serenity-screenplay-webdriver-4.1.0.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-cucumber\4.1.0\serenity-cucumber-4.1.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-core\7.15.0\cucumber-core-7.15.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-gherkin\7.15.0\cucumber-gherkin-7.15.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.15.0\cucumber-gherkin-messages-7.15.0.jar;C:\Users\User\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\User\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\User\.m2\repository\io\cucumber\tag-expressions\6.0.0\tag-expressions-6.0.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-expressions\17.0.1\cucumber-expressions-17.0.1.jar;C:\Users\User\.m2\repository\io\cucumber\datatable\7.15.0\datatable-7.15.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-plugin\7.15.0\cucumber-plugin-7.15.0.jar;C:\Users\User\.m2\repository\io\cucumber\docstring\7.15.0\docstring-7.15.0.jar;C:\Users\User\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\User\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\User\.m2\repository\io\cucumber\ci-environment\10.0.0\ci-environment-10.0.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-junit\7.15.0\cucumber-junit-7.15.0.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-csv\1.5\commons-csv-1.5.jar;C:\Users\User\.m2\repository\net\serenity-bdd\serenity-rest-assured\4.1.0\serenity-rest-assured-4.1.0.jar;C:\Users\User\.m2\repository\org\apache\groovy\groovy-json\4.0.13\groovy-json-4.0.13.jar;C:\Users\User\.m2\repository\org\apache\groovy\groovy-xml\4.0.13\groovy-xml-4.0.13.jar;C:\Users\User\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-java\7.18.0\cucumber-java-7.18.0.jar;C:\Users\User\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\User\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.18.0\cucumber-junit-platform-engine-7.18.0.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-suite\1.10.2\junit-platform-suite-1.10.2.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.2\junit-platform-suite-api-1.10.2.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.2\junit-platform-suite-engine-1.10.2.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.2\junit-platform-suite-commons-1.10.2.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.2\junit-platform-launcher-1.10.2.jar;C:\Users\User\.m2\repository\io\rest-assured\rest-assured\5.4.0\rest-assured-5.4.0.jar;C:\Users\User\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\User\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\User\.m2\repository\io\rest-assured\xml-path\5.4.0\xml-path-5.4.0.jar;C:\Users\User\.m2\repository\io\rest-assured\json-path\5.4.0\json-path-5.4.0.jar;C:\Users\User\.m2\repository\io\rest-assured\rest-assured-common\5.4.0\rest-assured-common-5.4.0.jar;C:\Users\User\.m2\repository\org\assertj\assertj-core\3.25.3\assertj-core-3.25.3.jar;C:\Users\User\.m2\repository\net\bytebuddy\byte-buddy\1.14.11\byte-buddy-1.14.11.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\User"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\User\Desktop\QA Assignment\seranity"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\User\AppData\Local\Temp\surefire17290544583531344999\surefirebooter-20260203233713114_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.9+7-LTS-338"/>
+    <property name="user.name" value="User"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\User\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\User\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.9"/>
+    <property name="user.dir" value="C:\Users\User\Desktop\QA Assignment\seranity"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\PowerShell\7;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Program Files\Microsoft\Azure Functions Core Tools\;c:\Users\User\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\PowerShell\7-preview\preview;C:\Users\User\AppData\Local\Programs\Python\Python311;C:\Program Files\PowerShell\7\;C:\Program Files\Java\jdk-21\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\User\Downloads\sonar-scanner-cli-8.0.1.6346-windows-x64\sonar-scanner-8.0.1.6346-windows-x64\bin;C:\Program Files\Oracle\VirtualBox;C:\ffmpeg\bin;C:\Program Files\Maven\mvn\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\User\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\User\AppData\Local\Programs\Python\Python311\;C:\Users\User\.console-ninja\.bin;C:\Program Files\Microsoft\Azure Functions Core Tools;C:\Users\User\AppData\Local\Microsoft\PowerAppsCLI\;C:\Users\User\AppData\Local\Microsoft\WindowsApps;C:\Users\User\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\User\.dotnet\tools;C:\Users\User\AppData\Roaming\npm;C:\Users\User\AppData\Local\Programs\Fiddler;C:\Users\User\AppData\Local\Programs\cursor\resources\app\bin;C:\Python31\Tools\Scripts;C:\Users\User\.dotnet\tools;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.9+7-LTS-338"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="Verify that Admin can successfully create a new plant via API with valid data" classname="Plant API - Admin" time="5.137">
+    <error message="Cannot read the array length because &quot;value&quot; is null" type="java.lang.NullPointerException"><![CDATA[java.lang.NullPointerException: Cannot read the array length because "value" is null
+	at java.base/java.lang.String.<init>(String.java:278)
+	at java.base/java.lang.String.valueOf(String.java:4479)
+	at com.plants.qa.steps.PlantApiSteps.responseContainsSuccessMessage(PlantApiSteps.java:213)
+	at ✽.response contains success message "Plant created successfully"(classpath:features/api/admin/plant_api_admin.feature:14)
+]]></error>
+    <system-out><![CDATA[
+@api @admin @TC_PLT_API_ADMIN_01 @FR-PLT-06
+Scenario: Verify that Admin can successfully create a new plant via API with valid data           &amp#27;[90m# features/api/admin/plant_api_admin.feature:8&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mAdmin user is authenticated with valid token&amp#27;[0m                                              &amp#27;[90m# com.plants.qa.steps.ApiAuthSteps.adminUserAuthenticated()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mat least one sub-category exists in the system&amp#27;[0m                                              &amp#27;[90m# com.plants.qa.steps.ApiPreconditionSteps.atLeastOneSubCategoryExists()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32madmin sends POST request to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/api/plants/category/3"&amp#27;[0m&amp#27;[32m with valid plant body for &amp#27;[0m&amp#27;[32m&amp#27;[1m"Anthurium"&amp#27;[0m &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.adminSendsPostWithValidBody(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mresponse status code is &amp#27;[0m&amp#27;[32m&amp#27;[1m201&amp#27;[0m                                                                &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseStatusCodeIs(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mresponse contains created plant object with generated ID&amp#27;[0m                                    &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsCreatedPlantWithId()&amp#27;[0m
+  &amp#27;[31mAnd &amp#27;[0m&amp#27;[31mresponse contains success message &amp#27;[0m&amp#27;[31m&amp#27;[1m"Plant created successfully"&amp#27;[0m                              &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsSuccessMessage(java.lang.String)&amp#27;[0m
+      &amp#27;[31mjava.lang.NullPointerException: Cannot read the array length because "value" is null
+	at java.base/java.lang.String.<init>(String.java:278)
+	at java.base/java.lang.String.valueOf(String.java:4479)
+	at com.plants.qa.steps.PlantApiSteps.responseContainsSuccessMessage(PlantApiSteps.java:213)
+	at ✽.response contains success message "Plant created successfully"(classpath:features/api/admin/plant_api_admin.feature:14)
+&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mnew plant is saved to database&amp#27;[0m                                                              &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.newPlantSaved()&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Feb 03, 2026 11:37:14 PM io.cucumber.junit.platform.engine.FeatureResolver resolvePackageResourceWarnIfNone
+WARNING: No features found in package 'com.plants.qa.runner'
+Feb 03, 2026 11:37:14 PM io.cucumber.junit.platform.engine.FeatureResolver resolvePackageResourceWarnIfNone
+WARNING: No features found in package 'com.plants.qa.runner'
+SLF4J: No SLF4J providers were found.
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="Verify that the system validates Quantity as mandatory when adding a new plant via API" classname="Plant API - Admin" time="0.322">
+    <error message="class java.lang.String cannot be cast to class [C (java.lang.String and [C are in module java.base of loader &apos;bootstrap&apos;)" type="java.lang.ClassCastException"><![CDATA[java.lang.ClassCastException: class java.lang.String cannot be cast to class [C (java.lang.String and [C are in module java.base of loader 'bootstrap')
+	at com.plants.qa.steps.PlantApiSteps.responseContainsMessageAndError(PlantApiSteps.java:229)
+	at ✽.response contains message "Validation failed" and error "BAD_REQUEST"(classpath:features/api/admin/plant_api_admin.feature:22)
+]]></error>
+    <system-out><![CDATA[
+@api @admin @TC_PLT_API_ADMIN_02 @FR-PLT-12
+Scenario: Verify that the system validates Quantity as mandatory when adding a new plant via API   &amp#27;[90m# features/api/admin/plant_api_admin.feature:18&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mAdmin user is authenticated with valid token&amp#27;[0m                                               &amp#27;[90m# com.plants.qa.steps.ApiAuthSteps.adminUserAuthenticated()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32madmin sends POST request to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/api/plants/category/3"&amp#27;[0m&amp#27;[32m with plant body without Quantity field&amp#27;[0m &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.adminSendsPostWithoutQuantity(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mresponse status code is &amp#27;[0m&amp#27;[32m&amp#27;[1m400&amp#27;[0m                                                                 &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseStatusCodeIs(int)&amp#27;[0m
+  &amp#27;[31mAnd &amp#27;[0m&amp#27;[31mresponse contains message &amp#27;[0m&amp#27;[31m&amp#27;[1m"Validation failed"&amp#27;[0m&amp#27;[31m and error &amp#27;[0m&amp#27;[31m&amp#27;[1m"BAD_REQUEST"&amp#27;[0m                        &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsMessageAndError(java.lang.String,java.lang.String)&amp#27;[0m
+      &amp#27;[31mjava.lang.ClassCastException: class java.lang.String cannot be cast to class [C (java.lang.String and [C are in module java.base of loader 'bootstrap')
+	at com.plants.qa.steps.PlantApiSteps.responseContainsMessageAndError(PlantApiSteps.java:229)
+	at ✽.response contains message "Validation failed" and error "BAD_REQUEST"(classpath:features/api/admin/plant_api_admin.feature:22)
+&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mresponse details contain &amp#27;[0m&amp#27;[36m&amp#27;[1m"quantity"&amp#27;[0m&amp#27;[36m &amp#27;[0m&amp#27;[36m&amp#27;[1m"Quantity is required"&amp#27;[0m                                   &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseDetailsContain(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mnew plant is NOT saved to database&amp#27;[0m                                                           &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.newPlantNotSaved()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that Admin can successfully delete a plant via API" classname="Plant API - Admin" time="0.253">
+    <error message="Cannot invoke the path method because no content-type was present in the response and no default parser has been set.&#10;&#10;You can specify a default parser using e.g.:&#10;RestAssured.defaultParser = Parser.JSON;&#10;" type="java.lang.IllegalStateException"><![CDATA[java.lang.IllegalStateException: 
+Cannot invoke the path method because no content-type was present in the response and no default parser has been set.
+
+You can specify a default parser using e.g.:
+RestAssured.defaultParser = Parser.JSON;
+
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl$_path_closure5.doCall(RestAssuredResponseOptionsGroovyImpl.groovy:404)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl$_path_closure5.doCall(RestAssuredResponseOptionsGroovyImpl.groovy)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:279)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1006)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaClassSite.call(PogoMetaClassSite.java:39)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:130)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.findContentType(RestAssuredResponseOptionsGroovyImpl.groovy:494)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.this$2$findContentType(RestAssuredResponseOptionsGroovyImpl.groovy)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.path(RestAssuredResponseOptionsGroovyImpl.groovy:403)
+	at io.restassured.internal.RestAssuredResponseOptionsImpl.path(RestAssuredResponseOptionsImpl.java:230)
+	at com.plants.qa.steps.PlantApiSteps.responseContainsSuccessMessage(PlantApiSteps.java:213)
+	at ✽.response contains success message "Plant deleted successfully"(classpath:features/api/admin/plant_api_admin.feature:32)
+]]></error>
+    <system-out><![CDATA[
+@api @admin @TC_PLT_API_ADMIN_03 @FR-PLT-09
+Scenario: Verify that Admin can successfully delete a plant via API        &amp#27;[90m# features/api/admin/plant_api_admin.feature:27&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mAdmin user is authenticated with valid token&amp#27;[0m                       &amp#27;[90m# com.plants.qa.steps.ApiAuthSteps.adminUserAuthenticated()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mplant with Id &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m exists in the system&amp#27;[0m                                 &amp#27;[90m# com.plants.qa.steps.ApiPreconditionSteps.plantWithIdExists(int)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32madmin sends DELETE request to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/api/plants/1"&amp#27;[0m                       &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.adminSendsDelete(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mresponse status code is &amp#27;[0m&amp#27;[32m&amp#27;[1m204&amp#27;[0m                                         &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseStatusCodeIs(int)&amp#27;[0m
+  &amp#27;[31mAnd &amp#27;[0m&amp#27;[31mresponse contains success message &amp#27;[0m&amp#27;[31m&amp#27;[1m"Plant deleted successfully"&amp#27;[0m       &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsSuccessMessage(java.lang.String)&amp#27;[0m
+      &amp#27;[31mjava.lang.IllegalStateException: Cannot invoke the path method because no content-type was present in the response and no default parser has been set.
+
+You can specify a default parser using e.g.:
+RestAssured.defaultParser = Parser.JSON;
+
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl$_path_closure5.doCall(RestAssuredResponseOptionsGroovyImpl.groovy:404)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl$_path_closure5.doCall(RestAssuredResponseOptionsGroovyImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:279)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1006)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaClassSite.call(PogoMetaClassSite.java:39)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:130)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.findContentType(RestAssuredResponseOptionsGroovyImpl.groovy:494)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.this$2$findContentType(RestAssuredResponseOptionsGroovyImpl.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.path(RestAssuredResponseOptionsGroovyImpl.groovy:403)
+	at io.restassured.internal.RestAssuredResponseOptionsImpl.path(RestAssuredResponseOptionsImpl.java:230)
+	at com.plants.qa.steps.PlantApiSteps.responseContainsSuccessMessage(PlantApiSteps.java:213)
+	at ✽.response contains success message "Plant deleted successfully"(classpath:features/api/admin/plant_api_admin.feature:32)
+&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36muser sends GET request to &amp#27;[0m&amp#27;[36m&amp#27;[1m"/api/plants/1"&amp#27;[0m                           &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.userSendsGet(java.lang.String)&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mresponse status code is &amp#27;[0m&amp#27;[36m&amp#27;[1m404&amp#27;[0m                                         &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseStatusCodeIs(int)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mresponse contains message &amp#27;[0m&amp#27;[36m&amp#27;[1m"Plant not found: 1"&amp#27;[0m&amp#27;[36m and error &amp#27;[0m&amp#27;[36m&amp#27;[1m"NOT_FOUND"&amp#27;[0m &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsMessageAndError(java.lang.String,java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that Admin can successfully update Category of an existing plant via API" classname="Plant API - Admin" time="0.374">
+    <error message="&quot;admin sends PUT request to &quot;/api/plants/1&quot; with updated category to Succulent id 4&quot; matches more than one step definition:&#10;  &quot;admin sends PUT request to {string} with updated category to Succulent id 4&quot; in com.plants.qa.steps.PlantApiSteps.adminSendsPutUpdateCategoryLiteral(java.lang.String)&#10;  &quot;admin sends PUT request to {string} with updated category to Succulent id {int}&quot; in com.plants.qa.steps.PlantApiSteps.adminSendsPutUpdateCategory(java.lang.String,int)" type="io.cucumber.core.runner.AmbiguousStepDefinitionsException"><![CDATA[io.cucumber.core.runner.AmbiguousStepDefinitionsException: 
+"admin sends PUT request to "/api/plants/1" with updated category to Succulent id 4" matches more than one step definition:
+  "admin sends PUT request to {string} with updated category to Succulent id 4" in com.plants.qa.steps.PlantApiSteps.adminSendsPutUpdateCategoryLiteral(java.lang.String)
+  "admin sends PUT request to {string} with updated category to Succulent id {int}" in com.plants.qa.steps.PlantApiSteps.adminSendsPutUpdateCategory(java.lang.String,int)
+	at io.cucumber.core.runner.CachingGlue.findStepDefinitionMatch(CachingGlue.java:406)
+	at io.cucumber.core.runner.CachingGlue.stepDefinitionMatch(CachingGlue.java:374)
+	at io.cucumber.core.runner.Runner.matchStepToStepDefinition(Runner.java:183)
+	at io.cucumber.core.runner.Runner.createTestStepsForPickleSteps(Runner.java:163)
+	at io.cucumber.core.runner.Runner.createTestCaseForPickle(Runner.java:146)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:74)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:112)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></error>
+    <system-out><![CDATA[
+@api @admin @TC_PLT_API_ADMIN_04 @FR-PLT-08
+Scenario: Verify that Admin can successfully update Category of an existing plant via API &amp#27;[90m# features/api/admin/plant_api_admin.feature:38&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mAdmin user is authenticated with valid token&amp#27;[0m                                      &amp#27;[90m# com.plants.qa.steps.ApiAuthSteps.adminUserAuthenticated()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mtwo sub-categories exist Flowering id 3 and Succulent id 4&amp#27;[0m                          &amp#27;[90m# com.plants.qa.steps.ApiPreconditionSteps.twoSubCategoriesExist()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mplant with id 1 exists with name &amp#27;[0m&amp#27;[32m&amp#27;[1m"Lily"&amp#27;[0m&amp#27;[32m price &amp#27;[0m&amp#27;[32m&amp#27;[1m1220&amp#27;[0m&amp#27;[32m quantity &amp#27;[0m&amp#27;[32m&amp#27;[1m8&amp#27;[0m&amp#27;[32m category Flowering&amp#27;[0m    &amp#27;[90m# com.plants.qa.steps.ApiPreconditionSteps.plantWithDetailsExists(java.lang.String,int,int)&amp#27;[0m
+  &amp#27;[31mWhen &amp#27;[0m&amp#27;[31madmin sends PUT request to "/api/plants/1" with updated category to Succulent id 4&amp#27;[0m
+      &amp#27;[31mio.cucumber.core.runner.AmbiguousStepDefinitionsException: "admin sends PUT request to "/api/plants/1" with updated category to Succulent id 4" matches more than one step definition:
+  "admin sends PUT request to {string} with updated category to Succulent id 4" in com.plants.qa.steps.PlantApiSteps.adminSendsPutUpdateCategoryLiteral(java.lang.String)
+  "admin sends PUT request to {string} with updated category to Succulent id {int}" in com.plants.qa.steps.PlantApiSteps.adminSendsPutUpdateCategory(java.lang.String,int)
+	at io.cucumber.core.runner.CachingGlue.findStepDefinitionMatch(CachingGlue.java:406)
+	at io.cucumber.core.runner.CachingGlue.stepDefinitionMatch(CachingGlue.java:374)
+	at io.cucumber.core.runner.Runner.matchStepToStepDefinition(Runner.java:183)
+	at io.cucumber.core.runner.Runner.createTestStepsForPickleSteps(Runner.java:163)
+	at io.cucumber.core.runner.Runner.createTestCaseForPickle(Runner.java:146)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:74)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:112)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:76)
+	at org.junit.platform.suite.engine.SuiteLauncher.execute(SuiteLauncher.java:63)
+	at org.junit.platform.suite.engine.SuiteTestDescriptor.execute(SuiteTestDescriptor.java:128)
+	at org.junit.platform.suite.engine.SuiteTestEngine.lambda$execute$0(SuiteTestEngine.java:73)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
+	at java.base/java.util.Spliterators$IteratorSpliterator.forEachRemaining(Spliterators.java:1939)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.platform.suite.engine.SuiteTestEngine.execute(SuiteTestEngine.java:73)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mresponse status code is &amp#27;[0m&amp#27;[36m&amp#27;[1m200&amp#27;[0m                                                        &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseStatusCodeIs(int)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mresponse contains updated plant object with new category&amp#27;[0m                            &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsUpdatedPlantWithCategory()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mresponse contains success message &amp#27;[0m&amp#27;[36m&amp#27;[1m"Plant updated successfully"&amp#27;[0m                      &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsSuccessMessage(java.lang.String)&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36muser sends GET request to &amp#27;[0m&amp#27;[36m&amp#27;[1m"/api/plants/1"&amp#27;[0m                                          &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.userSendsGet(java.lang.String)&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mretrieved plant has categoryId 4 Succulent&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that new plant create API rejects parent categories" classname="Plant API - Admin" time="0.282">
+    <error message="class java.lang.String cannot be cast to class [C (java.lang.String and [C are in module java.base of loader &apos;bootstrap&apos;)" type="java.lang.ClassCastException"><![CDATA[java.lang.ClassCastException: class java.lang.String cannot be cast to class [C (java.lang.String and [C are in module java.base of loader 'bootstrap')
+	at com.plants.qa.steps.PlantApiSteps.responseContainsMessageAndError(PlantApiSteps.java:229)
+	at ✽.response contains message "Plants can only be added to sub-categories" and error "BAD_REQUEST"(classpath:features/api/admin/plant_api_admin.feature:55)
+]]></error>
+    <system-out><![CDATA[
+@api @admin @TC_PLT_API_ADMIN_05 @FR-PLT-13
+Scenario: Verify that new plant create API rejects parent categories                                 &amp#27;[90m# features/api/admin/plant_api_admin.feature:50&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mAdmin user is authenticated with valid token&amp#27;[0m                                                 &amp#27;[90m# com.plants.qa.steps.ApiAuthSteps.adminUserAuthenticated()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mparent category &amp#27;[0m&amp#27;[32m&amp#27;[1m"Indoor"&amp#27;[0m&amp#27;[32m with id &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m&amp#27;[32m exists in the system&amp#27;[0m                                        &amp#27;[90m# com.plants.qa.steps.ApiPreconditionSteps.parentCategoryExists(java.lang.String,int)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32madmin sends POST request to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/api/plants/category/1"&amp#27;[0m&amp#27;[32m with valid plant body for &amp#27;[0m&amp#27;[32m&amp#27;[1m"Sunflower"&amp#27;[0m    &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.adminSendsPostWithValidBody(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mresponse status code is &amp#27;[0m&amp#27;[32m&amp#27;[1m400&amp#27;[0m                                                                   &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseStatusCodeIs(int)&amp#27;[0m
+  &amp#27;[31mAnd &amp#27;[0m&amp#27;[31mresponse contains message &amp#27;[0m&amp#27;[31m&amp#27;[1m"Plants can only be added to sub-categories"&amp#27;[0m&amp#27;[31m and error &amp#27;[0m&amp#27;[31m&amp#27;[1m"BAD_REQUEST"&amp#27;[0m &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsMessageAndError(java.lang.String,java.lang.String)&amp#27;[0m
+      &amp#27;[31mjava.lang.ClassCastException: class java.lang.String cannot be cast to class [C (java.lang.String and [C are in module java.base of loader 'bootstrap')
+	at com.plants.qa.steps.PlantApiSteps.responseContainsMessageAndError(PlantApiSteps.java:229)
+	at ✽.response contains message "Plants can only be added to sub-categories" and error "BAD_REQUEST"(classpath:features/api/admin/plant_api_admin.feature:55)
+&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mnew plant is NOT saved to database&amp#27;[0m                                                             &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.newPlantNotSaved()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that regular User can retrieve paginated list of plants via API" classname="Plant API - Regular User" time="0.454">
+    <system-out><![CDATA[
+@api @user @TC_PLT_API_USER_01 @FR-PLT-01
+Scenario: Verify that regular User can retrieve paginated list of plants via API      &amp#27;[90m# features/api/user/plant_api_user.feature:8&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mregular User is authenticated with valid token&amp#27;[0m                                &amp#27;[90m# com.plants.qa.steps.ApiAuthSteps.regularUserAuthenticated()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mat least 4 plants exist in the database&amp#27;[0m                                         &amp#27;[90m# com.plants.qa.steps.ApiPreconditionSteps.atLeast4PlantsExist()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser sends GET request to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/api/plants/paged"&amp#27;[0m&amp#27;[32m with query &amp#27;[0m&amp#27;[32m&amp#27;[1m"page=0"&amp#27;[0m&amp#27;[32m and &amp#27;[0m&amp#27;[32m&amp#27;[1m"size=2"&amp#27;[0m &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.userSendsGetWithTwoQueryParams(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mresponse status code is &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                                    &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseStatusCodeIs(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mresponse contains first two plants from the list&amp#27;[0m                                &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsFirstTwoPlants()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mresponse contains pagination metadata&amp#27;[0m                                           &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsPaginationMetadata()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mplants are returned with all fields name category price quantity&amp#27;[0m                &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.plantsHaveAllFields()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that regular User can search plants by name via API" classname="Plant API - Regular User" time="0.322">
+    <system-out><![CDATA[
+@api @user @TC_PLT_API_USER_02 @FR-PLT-02
+Scenario: Verify that regular User can search plants by name via API                                   &amp#27;[90m# features/api/user/plant_api_user.feature:18&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mregular user is authenticated with valid token&amp#27;[0m                                                 &amp#27;[90m# com.plants.qa.steps.ApiAuthSteps.regularUserAuthenticatedAlias()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mplants &amp#27;[0m&amp#27;[32m&amp#27;[1m"Rose Red"&amp#27;[0m&amp#27;[32m, &amp#27;[0m&amp#27;[32m&amp#27;[1m"Rose Pink"&amp#27;[0m&amp#27;[32m, and &amp#27;[0m&amp#27;[32m&amp#27;[1m"Tulip"&amp#27;[0m&amp#27;[32m exist in database&amp#27;[0m                                    &amp#27;[90m# com.plants.qa.steps.ApiPreconditionSteps.plantsExistInDatabase(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser sends GET request to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/api/plants/paged"&amp#27;[0m&amp#27;[32m with query &amp#27;[0m&amp#27;[32m&amp#27;[1m"name=Rose"&amp#27;[0m&amp#27;[32m and &amp#27;[0m&amp#27;[32m&amp#27;[1m"page=0"&amp#27;[0m&amp#27;[32m and &amp#27;[0m&amp#27;[32m&amp#27;[1m"size=10"&amp#27;[0m &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.userSendsGetWithThreeQueryParams(java.lang.String,java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mresponse status code is &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                                                     &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseStatusCodeIs(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mresponse contains only plants with &amp#27;[0m&amp#27;[32m&amp#27;[1m"Rose"&amp#27;[0m&amp#27;[32m in name&amp#27;[0m                                                &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsOnlyPlantsWithName(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32m&amp#27;[0m&amp#27;[32m&amp#27;[1m"Rose Red"&amp#27;[0m&amp#27;[32m is in the response&amp#27;[0m                                                                    &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.plantNameIsInResponse(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32m&amp#27;[0m&amp#27;[32m&amp#27;[1m"Rose Pink"&amp#27;[0m&amp#27;[32m is in the response&amp#27;[0m                                                                   &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.plantNameIsInResponse(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32m&amp#27;[0m&amp#27;[32m&amp#27;[1m"Tulip"&amp#27;[0m&amp#27;[32m is NOT in the response&amp#27;[0m                                                                   &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.plantNameNotInResponse(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that regular User can filter plants by category via API" classname="Plant API - Regular User" time="0.377">
+    <system-out><![CDATA[
+@api @user @TC_PLT_API_USER_03 @FR-PLT-03
+Scenario: Verify that regular User can filter plants by category via API                                  &amp#27;[90m# features/api/user/plant_api_user.feature:29&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mregular user is authenticated with valid token&amp#27;[0m                                                    &amp#27;[90m# com.plants.qa.steps.ApiAuthSteps.regularUserAuthenticatedAlias()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mplants exist in category &amp#27;[0m&amp#27;[32m&amp#27;[1m"Flowering"&amp#27;[0m&amp#27;[32m with id &amp#27;[0m&amp#27;[32m&amp#27;[1m3&amp#27;[0m&amp#27;[32m and &amp#27;[0m&amp#27;[32m&amp#27;[1m"Succulent"&amp#27;[0m&amp#27;[32m with id &amp#27;[0m&amp#27;[32m&amp#27;[1m4&amp#27;[0m                            &amp#27;[90m# com.plants.qa.steps.ApiPreconditionSteps.plantsExistInCategoriesWithIds(java.lang.String,int,java.lang.String,int)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser sends GET request to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/api/plants/paged"&amp#27;[0m&amp#27;[32m with query &amp#27;[0m&amp#27;[32m&amp#27;[1m"categoryId=3"&amp#27;[0m&amp#27;[32m and &amp#27;[0m&amp#27;[32m&amp#27;[1m"page=0"&amp#27;[0m&amp#27;[32m and &amp#27;[0m&amp#27;[32m&amp#27;[1m"size=10"&amp#27;[0m &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.userSendsGetWithThreeQueryParams(java.lang.String,java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mresponse status code is &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                                                        &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseStatusCodeIs(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mresponse contains only plants from category &amp#27;[0m&amp#27;[32m&amp#27;[1m"Flowering"&amp#27;[0m                                             &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsOnlyPlantsFromCategory(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mall returned plants have category with id &amp#27;[0m&amp#27;[32m&amp#27;[1m3&amp#27;[0m&amp#27;[32m and name &amp#27;[0m&amp#27;[32m&amp#27;[1m"Flowering"&amp#27;[0m                                    &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.allPlantsHaveCategoryIdAndName(int,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mno plants from &amp#27;[0m&amp#27;[32m&amp#27;[1m"Succulent"&amp#27;[0m&amp#27;[32m category are returned&amp#27;[0m                                                    &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.noPlantsFromCategoryReturned(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that a user is not allowed to create a new plant using the API" classname="Plant API - Regular User" time="0.271">
+    <error message="class java.lang.String cannot be cast to class [C (java.lang.String and [C are in module java.base of loader &apos;bootstrap&apos;)" type="java.lang.ClassCastException"><![CDATA[java.lang.ClassCastException: class java.lang.String cannot be cast to class [C (java.lang.String and [C are in module java.base of loader 'bootstrap')
+	at com.plants.qa.steps.PlantApiSteps.responseContainsStatusErrorPath(PlantApiSteps.java:192)
+	at ✽.response contains status 403 and error "Forbidden" and path "/api/plants/category/3"(classpath:features/api/user/plant_api_user.feature:44)
+]]></error>
+    <system-out><![CDATA[
+@api @user @TC_PLT_API_USER_04 @FR-PLT-06
+Scenario: Verify that a user is not allowed to create a new plant using the API            &amp#27;[90m# features/api/user/plant_api_user.feature:39&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser is authenticated with valid User role access token&amp#27;[0m                            &amp#27;[90m# com.plants.qa.steps.ApiAuthSteps.userAuthenticatedWithUserRole()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mat least one sub-category exists in the system&amp#27;[0m                                       &amp#27;[90m# com.plants.qa.steps.ApiPreconditionSteps.atLeastOneSubCategoryExists()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser sends POST request to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/api/plants/category/3"&amp#27;[0m&amp#27;[32m with valid plant body&amp#27;[0m           &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.userSendsPostWithValidBody(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mresponse status code is &amp#27;[0m&amp#27;[32m&amp#27;[1m403&amp#27;[0m                                                         &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseStatusCodeIs(int)&amp#27;[0m
+  &amp#27;[31mAnd &amp#27;[0m&amp#27;[31mresponse contains status &amp#27;[0m&amp#27;[31m&amp#27;[1m403&amp#27;[0m&amp#27;[31m and error &amp#27;[0m&amp#27;[31m&amp#27;[1m"Forbidden"&amp#27;[0m&amp#27;[31m and path &amp#27;[0m&amp#27;[31m&amp#27;[1m"/api/plants/category/3"&amp#27;[0m &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsStatusErrorPath(int,java.lang.String,java.lang.String)&amp#27;[0m
+      &amp#27;[31mjava.lang.ClassCastException: class java.lang.String cannot be cast to class [C (java.lang.String and [C are in module java.base of loader 'bootstrap')
+	at com.plants.qa.steps.PlantApiSteps.responseContainsStatusErrorPath(PlantApiSteps.java:192)
+	at ✽.response contains status 403 and error "Forbidden" and path "/api/plants/category/3"(classpath:features/api/user/plant_api_user.feature:44)
+&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mnew plant is NOT saved to database&amp#27;[0m                                                   &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.newPlantNotSaved()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that a user is not allowed to delete plants using the API" classname="Plant API - Regular User" time="0.224">
+    <error message="class java.lang.String cannot be cast to class [C (java.lang.String and [C are in module java.base of loader &apos;bootstrap&apos;)" type="java.lang.ClassCastException"><![CDATA[java.lang.ClassCastException: class java.lang.String cannot be cast to class [C (java.lang.String and [C are in module java.base of loader 'bootstrap')
+	at com.plants.qa.steps.PlantApiSteps.responseContainsStatusErrorPath(PlantApiSteps.java:192)
+	at ✽.response contains status 403 and error "Forbidden" and path "/api/plants/1"(classpath:features/api/user/plant_api_user.feature:53)
+]]></error>
+    <system-out><![CDATA[
+@api @user @TC_PLT_API_USER_05 @FR-PLT-09
+Scenario: Verify that a user is not allowed to delete plants using the API        &amp#27;[90m# features/api/user/plant_api_user.feature:48&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser is authenticated with valid User role access token&amp#27;[0m                   &amp#27;[90m# com.plants.qa.steps.ApiAuthSteps.userAuthenticatedWithUserRole()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mat least one plant exists with id &amp#27;[0m&amp#27;[32m&amp#27;[1m1&amp#27;[0m                                         &amp#27;[90m# com.plants.qa.steps.ApiPreconditionSteps.atLeastOnePlantExistsWithId(int)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser sends DELETE request to &amp#27;[0m&amp#27;[32m&amp#27;[1m"/api/plants/1"&amp#27;[0m                               &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.userSendsDelete(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mresponse status code is &amp#27;[0m&amp#27;[32m&amp#27;[1m403&amp#27;[0m                                                &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseStatusCodeIs(int)&amp#27;[0m
+  &amp#27;[31mAnd &amp#27;[0m&amp#27;[31mresponse contains status &amp#27;[0m&amp#27;[31m&amp#27;[1m403&amp#27;[0m&amp#27;[31m and error &amp#27;[0m&amp#27;[31m&amp#27;[1m"Forbidden"&amp#27;[0m&amp#27;[31m and path &amp#27;[0m&amp#27;[31m&amp#27;[1m"/api/plants/1"&amp#27;[0m &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.responseContainsStatusErrorPath(int,java.lang.String,java.lang.String)&amp#27;[0m
+      &amp#27;[31mjava.lang.ClassCastException: class java.lang.String cannot be cast to class [C (java.lang.String and [C are in module java.base of loader 'bootstrap')
+	at com.plants.qa.steps.PlantApiSteps.responseContainsStatusErrorPath(PlantApiSteps.java:192)
+	at ✽.response contains status 403 and error "Forbidden" and path "/api/plants/1"(classpath:features/api/user/plant_api_user.feature:53)
+&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mplant is NOT deleted from the database&amp#27;[0m                                      &amp#27;[90m# com.plants.qa.steps.PlantApiSteps.plantNotDeleted()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that &quot;Add a Plant&quot; button is only visible to admin" classname="Plant List - Admin Actions and Add Plant" time="13.935">
+    <system-out><![CDATA[
+@ui @admin @FR-PLT-10 @TC_PLT_UI_ADMIN_01
+Scenario: Verify that "Add a Plant" button is only visible to admin &amp#27;[90m# features/ui/admin/plant_list_admin.feature:8&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32maccounts exist for Admin and User roles&amp#27;[0m                     &amp#27;[90m# com.plants.qa.steps.AdminVisibilitySteps.accountsExistForAdminAndUser()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser logs in with Admin credentials&amp#27;[0m                          &amp#27;[90m# com.plants.qa.steps.LoginSteps.userLogsInWithAdminCredentials()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser navigates to Plant List page&amp#27;[0m                             &amp#27;[90m# com.plants.qa.steps.LoginSteps.userNavigatesToPlantListPage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32m&amp#27;[0m&amp#27;[32m&amp#27;[1m"Add a Plant"&amp#27;[0m&amp#27;[32m button is visible&amp#27;[0m                              &amp#27;[90m# com.plants.qa.steps.AdminVisibilitySteps.addPlantButtonIsVisible(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser logs out&amp#27;[0m                                                &amp#27;[90m# com.plants.qa.steps.LoginSteps.userLogsOut()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32muser is redirected to Login page&amp#27;[0m                             &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsRedirectedToLoginPage()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser logs in with User credentials&amp#27;[0m                           &amp#27;[90m# com.plants.qa.steps.LoginSteps.userLogsInWithUserCredentials()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser navigates to Plant List page&amp#27;[0m                             &amp#27;[90m# com.plants.qa.steps.LoginSteps.userNavigatesToPlantListPage()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32m&amp#27;[0m&amp#27;[32m&amp#27;[1m"Add a Plant"&amp#27;[0m&amp#27;[32m button is NOT visible&amp#27;[0m                          &amp#27;[90m# com.plants.qa.steps.AdminVisibilitySteps.addPlantButtonIsNotVisible(java.lang.String)&amp#27;[0m
+]]></system-out>
+    <system-err><![CDATA[Feb 03, 2026 11:37:26 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 03, 2026 11:37:26 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.110. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Verify that &quot;Edit&quot; action for plants is only visible to admin" classname="Plant List - Admin Actions and Add Plant" time="0.083">
+    <error message="The step &apos;at least one plant exists in the system&apos; and 2 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;at least one plant exists in the system&quot;)&#10;public void at_least_one_plant_exists_in_the_system() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;{string} action is visible under Actions column for each plant&quot;)&#10;public void action_is_visible_under_actions_column_for_each_plant(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;{string} action is NOT visible under Actions column for any plant&quot;)&#10;public void action_is_not_visible_under_actions_column_for_any_plant(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'at least one plant exists in the system' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("at least one plant exists in the system")
+public void at_least_one_plant_exists_in_the_system() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("{string} action is visible under Actions column for each plant")
+public void action_is_visible_under_actions_column_for_each_plant(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("{string} action is NOT visible under Actions column for any plant")
+public void action_is_not_visible_under_actions_column_for_any_plant(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></error>
+    <system-out><![CDATA[
+@ui @admin @FR-PLT-10 @TC_PLT_UI_ADMIN_02 @FR-PLT-07
+Scenario: Verify that "Edit" action for plants is only visible to admin &amp#27;[90m# features/ui/admin/plant_list_admin.feature:20&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32maccounts exist for Admin and User roles&amp#27;[0m                         &amp#27;[90m# com.plants.qa.steps.AdminVisibilitySteps.accountsExistForAdminAndUser()&amp#27;[0m
+  &amp#27;[33mAnd &amp#27;[0m&amp#27;[33mat least one plant exists in the system&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36muser logs in with Admin credentials&amp#27;[0m                              &amp#27;[90m# com.plants.qa.steps.LoginSteps.userLogsInWithAdminCredentials()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser navigates to Plant List page&amp#27;[0m                                 &amp#27;[90m# com.plants.qa.steps.LoginSteps.userNavigatesToPlantListPage()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36m"Edit" action is visible under Actions column for each plant&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36muser logs out&amp#27;[0m                                                    &amp#27;[90m# com.plants.qa.steps.LoginSteps.userLogsOut()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser logs in with User credentials&amp#27;[0m                                &amp#27;[90m# com.plants.qa.steps.LoginSteps.userLogsInWithUserCredentials()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser navigates to Plant List page&amp#27;[0m                                 &amp#27;[90m# com.plants.qa.steps.LoginSteps.userNavigatesToPlantListPage()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36m"Edit" action is NOT visible under Actions column for any plant&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that &quot;Delete&quot; action for plants is only visible to admin" classname="Plant List - Admin Actions and Add Plant" time="0.045">
+    <error message="The step &apos;at least one plant exists in the system&apos; and 2 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;at least one plant exists in the system&quot;)&#10;public void at_least_one_plant_exists_in_the_system() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;{string} action is visible under Actions column for each plant&quot;)&#10;public void action_is_visible_under_actions_column_for_each_plant(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;{string} action is NOT visible under Actions column for any plant&quot;)&#10;public void action_is_not_visible_under_actions_column_for_any_plant(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'at least one plant exists in the system' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("at least one plant exists in the system")
+public void at_least_one_plant_exists_in_the_system() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("{string} action is visible under Actions column for each plant")
+public void action_is_visible_under_actions_column_for_each_plant(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("{string} action is NOT visible under Actions column for any plant")
+public void action_is_not_visible_under_actions_column_for_any_plant(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></error>
+    <system-out><![CDATA[
+@ui @admin @FR-PLT-10 @TC_PLT_UI_ADMIN_03 @FR-PLT-07
+Scenario: Verify that "Delete" action for plants is only visible to admin &amp#27;[90m# features/ui/admin/plant_list_admin.feature:32&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32maccounts exist for Admin and User roles&amp#27;[0m                           &amp#27;[90m# com.plants.qa.steps.AdminVisibilitySteps.accountsExistForAdminAndUser()&amp#27;[0m
+  &amp#27;[33mAnd &amp#27;[0m&amp#27;[33mat least one plant exists in the system&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36muser logs in with Admin credentials&amp#27;[0m                                &amp#27;[90m# com.plants.qa.steps.LoginSteps.userLogsInWithAdminCredentials()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser navigates to Plant List page&amp#27;[0m                                   &amp#27;[90m# com.plants.qa.steps.LoginSteps.userNavigatesToPlantListPage()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36m"Delete" action is visible under Actions column for each plant&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36muser logs out&amp#27;[0m                                                      &amp#27;[90m# com.plants.qa.steps.LoginSteps.userLogsOut()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser logs in with User credentials&amp#27;[0m                                  &amp#27;[90m# com.plants.qa.steps.LoginSteps.userLogsInWithUserCredentials()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser navigates to Plant List page&amp#27;[0m                                   &amp#27;[90m# com.plants.qa.steps.LoginSteps.userNavigatesToPlantListPage()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36m"Delete" action is NOT visible under Actions column for any plant&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that Admin can successfully add new plants with valid inputs" classname="Plant List - Admin Actions and Add Plant" time="13.807">
+    <error message="Expected enabled element was not enabled" type="net.thucydides.core.webdriver.exceptions.ElementShouldBeEnabledException"><![CDATA[net.thucydides.core.webdriver.exceptions.ElementShouldBeEnabledException: Expected enabled element was not enabled
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilEnabled(WebElementFacadeImpl.java:1129)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilElementAvailable(WebElementFacadeImpl.java:908)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1211)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1231)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.click(Unknown Source)
+	at com.plants.qa.pages.PlantListPage.clickAddPlant(PlantListPage.java:84)
+	at com.plants.qa.steps.AddPlantSteps.userClicksAddPlantButton(AddPlantSteps.java:33)
+	at ✽.user clicks on "Add a Plant" button(classpath:features/ui/admin/plant_list_admin.feature:47)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for PlantListPage.addPlantButton to be enabled (tried for 10 second(s) with 100 milliseconds interval)
+	at org.openqa.selenium.support.ui.FluentWait.timeoutException(FluentWait.java:261)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilEnabled(WebElementFacadeImpl.java:1126)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilElementAvailable(WebElementFacadeImpl.java:908)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1211)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1231)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.click(Unknown Source)
+	at com.plants.qa.pages.PlantListPage.clickAddPlant(PlantListPage.java:84)
+	at com.plants.qa.steps.AddPlantSteps.userClicksAddPlantButton(AddPlantSteps.java:33)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:112)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.NoSuchElementException: Timed out after 2 seconds. Element not found
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: unknown
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.ajaxFindElement(SmartAjaxElementLocator.java:164)
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.findElement(SmartAjaxElementLocator.java:116)
+	at net.serenitybdd.core.pages.WebElementResolverByElementLocator.resolveForDriver(WebElementResolverByElementLocator.java:29)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getResolvedElement(WebElementFacadeImpl.java:188)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getElement(WebElementFacadeImpl.java:183)
+	at net.serenitybdd.core.pages.WebElementExpectations$3.apply(WebElementExpectations.java:63)
+	at net.serenitybdd.core.pages.WebElementExpectations$3.apply(WebElementExpectations.java:55)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:204)
+	... 31 more
+]]></error>
+    <system-out><![CDATA[
+@ui @admin @FR-PLT-10 @TC_PLT_UI_ADMIN_04 @FR-PLT-06
+Scenario: Verify that Admin can successfully add new plants with valid inputs &amp#27;[90m# features/ui/admin/plant_list_admin.feature:44&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mAdmin is logged in&amp#27;[0m                                                    &amp#27;[90m# com.plants.qa.steps.LoginSteps.adminIsLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mat least one sub-category exists&amp#27;[0m                                        &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.atLeastOneSubCategoryExists()&amp#27;[0m
+  &amp#27;[31mWhen &amp#27;[0m&amp#27;[31muser clicks on &amp#27;[0m&amp#27;[31m&amp#27;[1m"Add a Plant"&amp#27;[0m&amp#27;[31m button&amp#27;[0m                                    &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.userClicksAddPlantButton(java.lang.String)&amp#27;[0m
+      &amp#27;[31mnet.thucydides.core.webdriver.exceptions.ElementShouldBeEnabledException: Expected enabled element was not enabled
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilEnabled(WebElementFacadeImpl.java:1129)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilElementAvailable(WebElementFacadeImpl.java:908)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1211)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1231)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.click(Unknown Source)
+	at com.plants.qa.pages.PlantListPage.clickAddPlant(PlantListPage.java:84)
+	at com.plants.qa.steps.AddPlantSteps.userClicksAddPlantButton(AddPlantSteps.java:33)
+	at ✽.user clicks on "Add a Plant" button(classpath:features/ui/admin/plant_list_admin.feature:47)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for PlantListPage.addPlantButton to be enabled (tried for 10 second(s) with 100 milliseconds interval)
+	at org.openqa.selenium.support.ui.FluentWait.timeoutException(FluentWait.java:261)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilEnabled(WebElementFacadeImpl.java:1126)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilElementAvailable(WebElementFacadeImpl.java:908)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1211)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1231)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.click(Unknown Source)
+	at com.plants.qa.pages.PlantListPage.clickAddPlant(PlantListPage.java:84)
+	at com.plants.qa.steps.AddPlantSteps.userClicksAddPlantButton(AddPlantSteps.java:33)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:112)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:76)
+	at org.junit.platform.suite.engine.SuiteLauncher.execute(SuiteLauncher.java:63)
+	at org.junit.platform.suite.engine.SuiteTestDescriptor.execute(SuiteTestDescriptor.java:128)
+	at org.junit.platform.suite.engine.SuiteTestEngine.lambda$execute$0(SuiteTestEngine.java:73)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
+	at java.base/java.util.Spliterators$IteratorSpliterator.forEachRemaining(Spliterators.java:1939)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.platform.suite.engine.SuiteTestEngine.execute(SuiteTestEngine.java:73)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.NoSuchElementException: Timed out after 2 seconds. Element not found
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: unknown
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.ajaxFindElement(SmartAjaxElementLocator.java:164)
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.findElement(SmartAjaxElementLocator.java:116)
+	at net.serenitybdd.core.pages.WebElementResolverByElementLocator.resolveForDriver(WebElementResolverByElementLocator.java:29)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getResolvedElement(WebElementFacadeImpl.java:188)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getElement(WebElementFacadeImpl.java:183)
+	at net.serenitybdd.core.pages.WebElementExpectations$3.apply(WebElementExpectations.java:63)
+	at net.serenitybdd.core.pages.WebElementExpectations$3.apply(WebElementExpectations.java:55)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:204)
+	... 97 more
+&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser enters valid plant name&amp#27;[0m                                            &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.userEntersValidPlantName()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser selects a sub-category&amp#27;[0m                                             &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.userSelectsSubCategory()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser enters valid price&amp#27;[0m                                                 &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.userEntersValidPrice()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser enters valid quantity&amp#27;[0m                                              &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.userEntersValidQuantity()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser clicks Save button&amp#27;[0m                                                 &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.userClicksSaveButton()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mAdmin is redirected to Plants list page&amp#27;[0m                                &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.adminRedirectedToPlantsListPage()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mnew plant is displayed in the list&amp#27;[0m                                      &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.newPlantDisplayedInList()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify validation error when plant name length is less than minimum while adding" classname="Plant List - Admin Actions and Add Plant" time="5.753">
+    <error message="Timed out after 2 seconds. Element not found&#10;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception&#10;Build info: version: &apos;4.16.1&apos;, revision: &apos;9b4c83354e&apos;&#10;System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;&#10;Driver info: driver.version: unknown" type="org.openqa.selenium.NoSuchElementException"><![CDATA[org.openqa.selenium.NoSuchElementException: 
+Timed out after 2 seconds. Element not found
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: unknown
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.ajaxFindElement(SmartAjaxElementLocator.java:164)
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.findElement(SmartAjaxElementLocator.java:116)
+	at net.serenitybdd.core.pages.WebElementResolverByElementLocator.resolveForDriver(WebElementResolverByElementLocator.java:29)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getResolvedElement(WebElementFacadeImpl.java:188)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getElement(WebElementFacadeImpl.java:183)
+	at net.serenitybdd.core.pages.DropdownSelector.lambda$byVisibleText$0(DropdownSelector.java:24)
+	at net.serenitybdd.core.pages.WithRetries.perform(WithRetries.java:22)
+	at net.serenitybdd.core.pages.DropdownSelector.byVisibleText(DropdownSelector.java:22)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.selectByVisibleText(WebElementFacadeImpl.java:852)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.selectByVisibleText(Unknown Source)
+	at com.plants.qa.pages.AddPlantPage.selectSubCategory(AddPlantPage.java:46)
+	at com.plants.qa.steps.AddPlantSteps.userSelectsValidSubCategory(AddPlantSteps.java:83)
+	at ✽.user selects a valid sub-category(classpath:features/ui/admin/plant_list_admin.feature:62)
+]]></error>
+    <system-out><![CDATA[
+@ui @admin @FR-PLT-10 @TC_PLT_UI_ADMIN_05 @FR-PLT-12
+Scenario: Verify validation error when plant name length is less than minimum while adding &amp#27;[90m# features/ui/admin/plant_list_admin.feature:57&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mAdmin is logged in&amp#27;[0m                                                                 &amp#27;[90m# com.plants.qa.steps.LoginSteps.adminIsLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mat least one sub-category exists&amp#27;[0m                                                     &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.atLeastOneSubCategoryExists()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mAdmin is on Add a Plant page&amp#27;[0m                                                         &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.adminIsOnAddPlantPage()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser enters a plant name with less than 3 characters&amp#27;[0m                                &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.userEntersShortPlantName()&amp#27;[0m
+  &amp#27;[31mAnd &amp#27;[0m&amp#27;[31muser selects a valid sub-category&amp#27;[0m                                                    &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.userSelectsValidSubCategory()&amp#27;[0m
+      &amp#27;[31morg.openqa.selenium.NoSuchElementException: Timed out after 2 seconds. Element not found
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: unknown
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.ajaxFindElement(SmartAjaxElementLocator.java:164)
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.findElement(SmartAjaxElementLocator.java:116)
+	at net.serenitybdd.core.pages.WebElementResolverByElementLocator.resolveForDriver(WebElementResolverByElementLocator.java:29)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getResolvedElement(WebElementFacadeImpl.java:188)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getElement(WebElementFacadeImpl.java:183)
+	at net.serenitybdd.core.pages.DropdownSelector.lambda$byVisibleText$0(DropdownSelector.java:24)
+	at net.serenitybdd.core.pages.WithRetries.perform(WithRetries.java:22)
+	at net.serenitybdd.core.pages.DropdownSelector.byVisibleText(DropdownSelector.java:22)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.selectByVisibleText(WebElementFacadeImpl.java:852)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.selectByVisibleText(Unknown Source)
+	at com.plants.qa.pages.AddPlantPage.selectSubCategory(AddPlantPage.java:46)
+	at com.plants.qa.steps.AddPlantSteps.userSelectsValidSubCategory(AddPlantSteps.java:83)
+	at ✽.user selects a valid sub-category(classpath:features/ui/admin/plant_list_admin.feature:62)
+&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser enters a valid price&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser enters a valid quantity&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser clicks Save&amp#27;[0m                                                                     &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.userClicksSave()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mname length validation error message is visible below the field&amp#27;[0m                     &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.nameValidationErrorVisible()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mplant is NOT saved&amp#27;[0m                                                                   &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.plantNotSaved()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that Admin is redirected to Plant List when clicking Cancel from Add a Plant page" classname="Plant List - Admin Actions and Add Plant" time="3.736">
+    <system-out><![CDATA[
+@ui @admin @FR-PLT-10 @TC_PLT_UI_ADMIN_06 @FR-PLT-12
+Scenario: Verify that Admin is redirected to Plant List when clicking Cancel from Add a Plant page &amp#27;[90m# features/ui/admin/plant_list_admin.feature:70&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mAdmin is logged in&amp#27;[0m                                                                         &amp#27;[90m# com.plants.qa.steps.LoginSteps.adminIsLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mAdmin is on Add a Plant page&amp#27;[0m                                                                 &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.adminIsOnAddPlantPage()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser clicks on &amp#27;[0m&amp#27;[32m&amp#27;[1m"Cancel"&amp#27;[0m&amp#27;[32m button&amp#27;[0m                                                              &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.userClicksAddPlantButton(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mAdmin is redirected to Plant List page&amp#27;[0m                                                      &amp#27;[90m# com.plants.qa.steps.AddPlantSteps.adminRedirectedToPlantListPage()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that User can use search functionality to find plants by name" classname="Plant List - User Search and Filter" time="2.805">
+    <system-out><![CDATA[
+@ui @user @TC_PLT_UI_USER_01 @FR-PLT-02 @TC_PLT_UI_USER_01
+Scenario: Verify that User can use search functionality to find plants by name &amp#27;[90m# features/ui/user/plant_list_user.feature:12&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32muser is logged in&amp#27;[0m                                                      &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser is on Plant List page&amp#27;[0m                                               &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsOnPlantListPage()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mplants &amp#27;[0m&amp#27;[32m&amp#27;[1m"Rose"&amp#27;[0m&amp#27;[32m, &amp#27;[0m&amp#27;[32m&amp#27;[1m"Tulip"&amp#27;[0m&amp#27;[32m, and &amp#27;[0m&amp#27;[32m&amp#27;[1m"Cactus"&amp#27;[0m&amp#27;[32m exist in the system&amp#27;[0m               &amp#27;[90m# com.plants.qa.steps.PlantListPreconditionSteps.plantsExistInSystem(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser enters &amp#27;[0m&amp#27;[32m&amp#27;[1m"Rose"&amp#27;[0m&amp#27;[32m in the search field&amp#27;[0m                                  &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userEntersInSearchField(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser presses Enter or clicks Search button&amp#27;[0m                               &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userPressesEnterOrClicksSearch()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32msearch results display only plants with &amp#27;[0m&amp#27;[32m&amp#27;[1m"Rose"&amp#27;[0m&amp#27;[32m in name&amp#27;[0m                  &amp#27;[90m# com.plants.qa.steps.PlantListSteps.searchResultsDisplayOnlyPlantsWithName(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mplants &amp#27;[0m&amp#27;[32m&amp#27;[1m"Tulip"&amp#27;[0m&amp#27;[32m and &amp#27;[0m&amp#27;[32m&amp#27;[1m"Cactus"&amp#27;[0m&amp#27;[32m are not displayed&amp#27;[0m                            &amp#27;[90m# com.plants.qa.steps.PlantListSteps.plantsAreNotDisplayed(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser clears the search field&amp#27;[0m                                            &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userClearsSearchField()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mall plants including &amp#27;[0m&amp#27;[32m&amp#27;[1m"Rose"&amp#27;[0m&amp#27;[32m, &amp#27;[0m&amp#27;[32m&amp#27;[1m"Tulip"&amp#27;[0m&amp#27;[32m, &amp#27;[0m&amp#27;[32m&amp#27;[1m"Cactus"&amp#27;[0m&amp#27;[32m are displayed again&amp#27;[0m      &amp#27;[90m# com.plants.qa.steps.PlantListSteps.allPlantsIncludingAreDisplayed(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that the system displays &quot;No plants found&quot; when no plants match the search" classname="Plant List - User Search and Filter" time="1.979">
+    <failure message="&#10;expected: 0&#10; but was: 3" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+
+expected: 0
+ but was: 3
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at com.plants.qa.steps.PlantListSteps.searchResultsDisplayNoRecords(PlantListSteps.java:56)
+	at ✽.search results display no records(classpath:features/ui/user/plant_list_user.feature:26)
+]]></failure>
+    <system-out><![CDATA[
+@ui @user @TC_PLT_UI_USER_01 @FR-PLT-02 @TC_PLT_UI_USER_02
+Scenario: Verify that the system displays "No plants found" when no plants match the search &amp#27;[90m# features/ui/user/plant_list_user.feature:22&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32muser is logged in&amp#27;[0m                                                                   &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser is on Plant List page&amp#27;[0m                                                            &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsOnPlantListPage()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mno plants contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"Rose"&amp#27;[0m&amp#27;[32m in their names&amp#27;[0m                                             &amp#27;[90m# com.plants.qa.steps.PlantListPreconditionSteps.noPlantsContainInNames(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser enters &amp#27;[0m&amp#27;[32m&amp#27;[1m"Rose"&amp#27;[0m&amp#27;[32m in the search field&amp#27;[0m                                               &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userEntersInSearchField(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser presses Enter or clicks Search button&amp#27;[0m                                            &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userPressesEnterOrClicksSearch()&amp#27;[0m
+  &amp#27;[31mThen &amp#27;[0m&amp#27;[31msearch results display no records&amp#27;[0m                                                    &amp#27;[90m# com.plants.qa.steps.PlantListSteps.searchResultsDisplayNoRecords()&amp#27;[0m
+      &amp#27;[31morg.opentest4j.AssertionFailedError: 
+expected: 0
+ but was: 3
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at com.plants.qa.steps.PlantListSteps.searchResultsDisplayNoRecords(PlantListSteps.java:56)
+	at ✽.search results display no records(classpath:features/ui/user/plant_list_user.feature:26)
+&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36msystem displays the message &amp#27;[0m&amp#27;[36m&amp#27;[1m"No plants found"&amp#27;[0m                                         &amp#27;[90m# com.plants.qa.steps.PlantListSteps.systemDisplaysMessage(java.lang.String)&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36muser clears the search field&amp#27;[0m                                                         &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userClearsSearchField()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mall plants are displayed again&amp#27;[0m                                                       &amp#27;[90m# com.plants.qa.steps.PlantListSteps.allPlantsAreDisplayedAgain()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that User can filter plants by category and see filtered results" classname="Plant List - User Search and Filter" time="13.739">
+    <error message="Expected enabled element was not enabled" type="net.thucydides.core.webdriver.exceptions.ElementShouldBeEnabledException"><![CDATA[net.thucydides.core.webdriver.exceptions.ElementShouldBeEnabledException: Expected enabled element was not enabled
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilEnabled(WebElementFacadeImpl.java:1129)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilElementAvailable(WebElementFacadeImpl.java:908)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1211)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1231)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.click(Unknown Source)
+	at com.plants.qa.pages.PlantListPage.openCategoryDropdown(PlantListPage.java:68)
+	at com.plants.qa.steps.PlantListSteps.userClicksCategoryFilterDropdown(PlantListSteps.java:72)
+	at ✽.user clicks on Category filter dropdown(classpath:features/ui/user/plant_list_user.feature:34)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for PlantListPage.categoryDropdown to be enabled (tried for 10 second(s) with 100 milliseconds interval)
+	at org.openqa.selenium.support.ui.FluentWait.timeoutException(FluentWait.java:261)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilEnabled(WebElementFacadeImpl.java:1126)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilElementAvailable(WebElementFacadeImpl.java:908)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1211)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1231)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.click(Unknown Source)
+	at com.plants.qa.pages.PlantListPage.openCategoryDropdown(PlantListPage.java:68)
+	at com.plants.qa.steps.PlantListSteps.userClicksCategoryFilterDropdown(PlantListSteps.java:72)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:112)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.NoSuchElementException: Timed out after 2 seconds. Element not found
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: unknown
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.ajaxFindElement(SmartAjaxElementLocator.java:164)
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.findElement(SmartAjaxElementLocator.java:116)
+	at net.serenitybdd.core.pages.WebElementResolverByElementLocator.resolveForDriver(WebElementResolverByElementLocator.java:29)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getResolvedElement(WebElementFacadeImpl.java:188)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getElement(WebElementFacadeImpl.java:183)
+	at net.serenitybdd.core.pages.WebElementExpectations$3.apply(WebElementExpectations.java:63)
+	at net.serenitybdd.core.pages.WebElementExpectations$3.apply(WebElementExpectations.java:55)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:204)
+	... 31 more
+]]></error>
+    <system-out><![CDATA[
+@ui @user @TC_PLT_UI_USER_01 @FR-PLT-02 @TC_PLT_UI_USER_03 @FR-PLT-03
+Scenario: Verify that User can filter plants by category and see filtered results &amp#27;[90m# features/ui/user/plant_list_user.feature:32&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32muser is logged in&amp#27;[0m                                                         &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser is on Plant List page&amp#27;[0m                                                  &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsOnPlantListPage()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mplants exist in categories &amp#27;[0m&amp#27;[32m&amp#27;[1m"Flowering Plants"&amp#27;[0m&amp#27;[32m and &amp#27;[0m&amp#27;[32m&amp#27;[1m"Succulents"&amp#27;[0m            &amp#27;[90m# com.plants.qa.steps.PlantListPreconditionSteps.plantsExistInCategories(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[31mWhen &amp#27;[0m&amp#27;[31muser clicks on Category filter dropdown&amp#27;[0m                                    &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userClicksCategoryFilterDropdown()&amp#27;[0m
+      &amp#27;[31mnet.thucydides.core.webdriver.exceptions.ElementShouldBeEnabledException: Expected enabled element was not enabled
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilEnabled(WebElementFacadeImpl.java:1129)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilElementAvailable(WebElementFacadeImpl.java:908)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1211)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1231)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.click(Unknown Source)
+	at com.plants.qa.pages.PlantListPage.openCategoryDropdown(PlantListPage.java:68)
+	at com.plants.qa.steps.PlantListSteps.userClicksCategoryFilterDropdown(PlantListSteps.java:72)
+	at ✽.user clicks on Category filter dropdown(classpath:features/ui/user/plant_list_user.feature:34)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for PlantListPage.categoryDropdown to be enabled (tried for 10 second(s) with 100 milliseconds interval)
+	at org.openqa.selenium.support.ui.FluentWait.timeoutException(FluentWait.java:261)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilEnabled(WebElementFacadeImpl.java:1126)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilElementAvailable(WebElementFacadeImpl.java:908)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1211)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1231)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.click(Unknown Source)
+	at com.plants.qa.pages.PlantListPage.openCategoryDropdown(PlantListPage.java:68)
+	at com.plants.qa.steps.PlantListSteps.userClicksCategoryFilterDropdown(PlantListSteps.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:112)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:76)
+	at org.junit.platform.suite.engine.SuiteLauncher.execute(SuiteLauncher.java:63)
+	at org.junit.platform.suite.engine.SuiteTestDescriptor.execute(SuiteTestDescriptor.java:128)
+	at org.junit.platform.suite.engine.SuiteTestEngine.lambda$execute$0(SuiteTestEngine.java:73)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
+	at java.base/java.util.Spliterators$IteratorSpliterator.forEachRemaining(Spliterators.java:1939)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.platform.suite.engine.SuiteTestEngine.execute(SuiteTestEngine.java:73)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.NoSuchElementException: Timed out after 2 seconds. Element not found
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: unknown
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.ajaxFindElement(SmartAjaxElementLocator.java:164)
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.findElement(SmartAjaxElementLocator.java:116)
+	at net.serenitybdd.core.pages.WebElementResolverByElementLocator.resolveForDriver(WebElementResolverByElementLocator.java:29)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getResolvedElement(WebElementFacadeImpl.java:188)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getElement(WebElementFacadeImpl.java:183)
+	at net.serenitybdd.core.pages.WebElementExpectations$3.apply(WebElementExpectations.java:63)
+	at net.serenitybdd.core.pages.WebElementExpectations$3.apply(WebElementExpectations.java:55)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:204)
+	... 97 more
+&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser selects &amp#27;[0m&amp#27;[36m&amp#27;[1m"Flowering Plants"&amp#27;[0m&amp#27;[36m from dropdown&amp#27;[0m                               &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userSelectsFromDropdown(java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser clicks Search&amp#27;[0m                                                          &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userClicksSearch()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36monly plants from &amp#27;[0m&amp#27;[36m&amp#27;[1m"Flowering Plants"&amp#27;[0m&amp#27;[36m category are displayed&amp#27;[0m                 &amp#27;[90m# com.plants.qa.steps.PlantListSteps.onlyPlantsFromCategoryDisplayed(java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mplants from &amp#27;[0m&amp#27;[36m&amp#27;[1m"Succulents"&amp#27;[0m&amp#27;[36m category are not displayed&amp#27;[0m                         &amp#27;[90m# com.plants.qa.steps.PlantListSteps.plantsFromCategoryNotDisplayed(java.lang.String)&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36muser selects &amp#27;[0m&amp#27;[36m&amp#27;[1m"All Categories"&amp#27;[0m                                              &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userSelectsAllCategories(java.lang.String)&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mall plants from all categories are displayed&amp#27;[0m                               &amp#27;[90m# com.plants.qa.steps.PlantListSteps.allPlantsFromAllCategoriesDisplayed()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that the system displays &quot;No plants found&quot; when no plants exist for selected category" classname="Plant List - User Search and Filter" time="13.994">
+    <error message="Expected enabled element was not enabled" type="net.thucydides.core.webdriver.exceptions.ElementShouldBeEnabledException"><![CDATA[net.thucydides.core.webdriver.exceptions.ElementShouldBeEnabledException: Expected enabled element was not enabled
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilEnabled(WebElementFacadeImpl.java:1129)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilElementAvailable(WebElementFacadeImpl.java:908)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1211)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1231)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.click(Unknown Source)
+	at com.plants.qa.pages.PlantListPage.openCategoryDropdown(PlantListPage.java:68)
+	at com.plants.qa.steps.PlantListSteps.userClicksCategoryFilterDropdown(PlantListSteps.java:72)
+	at ✽.user clicks on Category filter dropdown(classpath:features/ui/user/plant_list_user.feature:45)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for PlantListPage.categoryDropdown to be enabled (tried for 10 second(s) with 100 milliseconds interval)
+	at org.openqa.selenium.support.ui.FluentWait.timeoutException(FluentWait.java:261)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilEnabled(WebElementFacadeImpl.java:1126)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilElementAvailable(WebElementFacadeImpl.java:908)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1211)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1231)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.click(Unknown Source)
+	at com.plants.qa.pages.PlantListPage.openCategoryDropdown(PlantListPage.java:68)
+	at com.plants.qa.steps.PlantListSteps.userClicksCategoryFilterDropdown(PlantListSteps.java:72)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:112)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.NoSuchElementException: Timed out after 2 seconds. Element not found
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: unknown
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.ajaxFindElement(SmartAjaxElementLocator.java:164)
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.findElement(SmartAjaxElementLocator.java:116)
+	at net.serenitybdd.core.pages.WebElementResolverByElementLocator.resolveForDriver(WebElementResolverByElementLocator.java:29)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getResolvedElement(WebElementFacadeImpl.java:188)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getElement(WebElementFacadeImpl.java:183)
+	at net.serenitybdd.core.pages.WebElementExpectations$3.apply(WebElementExpectations.java:63)
+	at net.serenitybdd.core.pages.WebElementExpectations$3.apply(WebElementExpectations.java:55)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:204)
+	... 31 more
+]]></error>
+    <system-out><![CDATA[
+@ui @user @TC_PLT_UI_USER_01 @FR-PLT-02 @TC_PLT_UI_USER_04 @FR-PLT-03
+Scenario: Verify that the system displays "No plants found" when no plants exist for selected category &amp#27;[90m# features/ui/user/plant_list_user.feature:43&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32muser is logged in&amp#27;[0m                                                                              &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser is on Plant List page&amp#27;[0m                                                                       &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsOnPlantListPage()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mno plants exist for the category &amp#27;[0m&amp#27;[32m&amp#27;[1m"Flowering"&amp#27;[0m                                                   &amp#27;[90m# com.plants.qa.steps.PlantListPreconditionSteps.noPlantsExistForCategory(java.lang.String)&amp#27;[0m
+  &amp#27;[31mWhen &amp#27;[0m&amp#27;[31muser clicks on Category filter dropdown&amp#27;[0m                                                         &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userClicksCategoryFilterDropdown()&amp#27;[0m
+      &amp#27;[31mnet.thucydides.core.webdriver.exceptions.ElementShouldBeEnabledException: Expected enabled element was not enabled
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilEnabled(WebElementFacadeImpl.java:1129)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilElementAvailable(WebElementFacadeImpl.java:908)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1211)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1231)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.click(Unknown Source)
+	at com.plants.qa.pages.PlantListPage.openCategoryDropdown(PlantListPage.java:68)
+	at com.plants.qa.steps.PlantListSteps.userClicksCategoryFilterDropdown(PlantListSteps.java:72)
+	at ✽.user clicks on Category filter dropdown(classpath:features/ui/user/plant_list_user.feature:45)
+Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for PlantListPage.categoryDropdown to be enabled (tried for 10 second(s) with 100 milliseconds interval)
+	at org.openqa.selenium.support.ui.FluentWait.timeoutException(FluentWait.java:261)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilEnabled(WebElementFacadeImpl.java:1126)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.waitUntilElementAvailable(WebElementFacadeImpl.java:908)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1211)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.click(WebElementFacadeImpl.java:1231)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at net.thucydides.core.annotations.locators.AbstractSingleItemHandler.invoke(AbstractSingleItemHandler.java:43)
+	at jdk.proxy2/jdk.proxy2.$Proxy42.click(Unknown Source)
+	at com.plants.qa.pages.PlantListPage.openCategoryDropdown(PlantListPage.java:68)
+	at com.plants.qa.steps.PlantListSteps.userClicksCategoryFilterDropdown(PlantListSteps.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:84)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:56)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:112)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:76)
+	at org.junit.platform.suite.engine.SuiteLauncher.execute(SuiteLauncher.java:63)
+	at org.junit.platform.suite.engine.SuiteTestDescriptor.execute(SuiteTestDescriptor.java:128)
+	at org.junit.platform.suite.engine.SuiteTestEngine.lambda$execute$0(SuiteTestEngine.java:73)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
+	at java.base/java.util.Spliterators$IteratorSpliterator.forEachRemaining(Spliterators.java:1939)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.platform.suite.engine.SuiteTestEngine.execute(SuiteTestEngine.java:73)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.NoSuchElementException: Timed out after 2 seconds. Element not found
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: driver.version: unknown
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.ajaxFindElement(SmartAjaxElementLocator.java:164)
+	at net.thucydides.core.annotations.locators.SmartAjaxElementLocator.findElement(SmartAjaxElementLocator.java:116)
+	at net.serenitybdd.core.pages.WebElementResolverByElementLocator.resolveForDriver(WebElementResolverByElementLocator.java:29)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getResolvedElement(WebElementFacadeImpl.java:188)
+	at net.serenitybdd.core.pages.WebElementFacadeImpl.getElement(WebElementFacadeImpl.java:183)
+	at net.serenitybdd.core.pages.WebElementExpectations$3.apply(WebElementExpectations.java:63)
+	at net.serenitybdd.core.pages.WebElementExpectations$3.apply(WebElementExpectations.java:55)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:204)
+	... 97 more
+&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser selects &amp#27;[0m&amp#27;[36m&amp#27;[1m"Flowering"&amp#27;[0m&amp#27;[36m from dropdown&amp#27;[0m                                                           &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userSelectsFromDropdown(java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36muser clicks Search&amp#27;[0m                                                                               &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userClicksSearch()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36msearch results display no records&amp#27;[0m                                                               &amp#27;[90m# com.plants.qa.steps.PlantListSteps.searchResultsDisplayNoRecords()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36msystem displays the message &amp#27;[0m&amp#27;[36m&amp#27;[1m"No plants found"&amp#27;[0m                                                    &amp#27;[90m# com.plants.qa.steps.PlantListSteps.systemDisplaysMessage(java.lang.String)&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36muser selects &amp#27;[0m&amp#27;[36m&amp#27;[1m"All Categories"&amp#27;[0m&amp#27;[36m from the category dropdown&amp#27;[0m                                        &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userSelectsFromCategoryDropdown(java.lang.String)&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mall plants from all categories are displayed again&amp#27;[0m                                              &amp#27;[90m# com.plants.qa.steps.PlantListSteps.allPlantsFromAllCategoriesDisplayedAgain()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that User can sort plants by Price and see sorted results" classname="Plant List - User Search and Filter" time="2.026">
+    <failure message="[Prices should be ascending] &#10;expected: [150.0, 500.0, 600.0, 800.0, 1000.0, 1000.0, 1000.0, 1500.0]&#10; but was: [150.0, 600.0, 800.0, 1000.0, 1000.0, 1000.0, 1500.0, 500.0]" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+[Prices should be ascending] 
+expected: [150.0, 500.0, 600.0, 800.0, 1000.0, 1000.0, 1000.0, 1500.0]
+ but was: [150.0, 600.0, 800.0, 1000.0, 1000.0, 1000.0, 1500.0, 500.0]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at com.plants.qa.steps.PlantListSteps.plantsSortedByPriceLowToHigh(PlantListSteps.java:146)
+	at ✽.plants are sorted by price from lowest to highest(classpath:features/ui/user/plant_list_user.feature:58)
+]]></failure>
+    <system-out><![CDATA[
+@ui @user @TC_PLT_UI_USER_01 @FR-PLT-02 @TC_PLT_UI_USER_05 @FR-PLT-04
+Scenario: Verify that User can sort plants by Price and see sorted results &amp#27;[90m# features/ui/user/plant_list_user.feature:54&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32muser is logged in&amp#27;[0m                                                  &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser is on Plant List page&amp#27;[0m                                           &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsOnPlantListPage()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mplants exist with various prices&amp#27;[0m                                   &amp#27;[90m# com.plants.qa.steps.PlantListPreconditionSteps.plantsExistWithVariousPrices()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser clicks on &amp#27;[0m&amp#27;[32m&amp#27;[1m"Price"&amp#27;[0m&amp#27;[32m column header&amp#27;[0m                                &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userClicksPriceColumnHeader(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32msort indicator shows ascending order&amp#27;[0m                                &amp#27;[90m# com.plants.qa.steps.PlantListSteps.sortIndicatorShowsAscending()&amp#27;[0m
+  &amp#27;[31mAnd &amp#27;[0m&amp#27;[31mplants are sorted by price from lowest to highest&amp#27;[0m                    &amp#27;[90m# com.plants.qa.steps.PlantListSteps.plantsSortedByPriceLowToHigh()&amp#27;[0m
+      &amp#27;[31morg.opentest4j.AssertionFailedError: [Prices should be ascending] 
+expected: [150.0, 500.0, 600.0, 800.0, 1000.0, 1000.0, 1000.0, 1500.0]
+ but was: [150.0, 600.0, 800.0, 1000.0, 1000.0, 1000.0, 1500.0, 500.0]
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at com.plants.qa.steps.PlantListSteps.plantsSortedByPriceLowToHigh(PlantListSteps.java:146)
+	at ✽.plants are sorted by price from lowest to highest(classpath:features/ui/user/plant_list_user.feature:58)
+&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36muser clicks on &amp#27;[0m&amp#27;[36m&amp#27;[1m"Price"&amp#27;[0m&amp#27;[36m column header again&amp#27;[0m                          &amp#27;[90m# com.plants.qa.steps.PlantListSteps.userClicksPriceColumnHeaderAgain(java.lang.String)&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36msort indicator shows descending order&amp#27;[0m                               &amp#27;[90m# com.plants.qa.steps.PlantListSteps.sortIndicatorShowsDescending()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mplants are sorted by price from highest to lowest&amp#27;[0m                    &amp#27;[90m# com.plants.qa.steps.PlantListSteps.plantsSortedByPriceHighToLow()&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that User can see &quot;Low&quot; badge for plants with quantity below 5" classname="Plant List - User Search and Filter" time="1.297">
+    <failure message="[Low badge should be visible for Orchid] &#10;Expecting value to be true but was false" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+[Low badge should be visible for Orchid] 
+Expecting value to be true but was false
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at com.plants.qa.steps.PlantListSteps.badgeVisibleForPlant(PlantListSteps.java:165)
+	at ✽."Low" badge is visible near the quantity for "Orchid"(classpath:features/ui/user/plant_list_user.feature:66)
+]]></failure>
+    <system-out><![CDATA[
+@ui @user @TC_PLT_UI_USER_01 @FR-PLT-02 @TC_PLT_UI_USER_06 @FR-PLT-05
+Scenario: Verify that User can see "Low" badge for plants with quantity below 5 &amp#27;[90m# features/ui/user/plant_list_user.feature:64&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32muser is logged in&amp#27;[0m                                                       &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser is on Plant List page&amp#27;[0m                                                &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsOnPlantListPage()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mplant &amp#27;[0m&amp#27;[32m&amp#27;[1m"Orchid"&amp#27;[0m&amp#27;[32m exists with Quantity &amp#27;[0m&amp#27;[32m&amp#27;[1m"2"&amp#27;[0m                                 &amp#27;[90m# com.plants.qa.steps.PlantListPreconditionSteps.plantExistsWithQuantity(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[31mThen &amp#27;[0m&amp#27;[31m&amp#27;[0m&amp#27;[31m&amp#27;[1m"Low"&amp#27;[0m&amp#27;[31m badge is visible near the quantity for &amp#27;[0m&amp#27;[31m&amp#27;[1m"Orchid"&amp#27;[0m                    &amp#27;[90m# com.plants.qa.steps.PlantListSteps.badgeVisibleForPlant(java.lang.String,java.lang.String)&amp#27;[0m
+      &amp#27;[31morg.opentest4j.AssertionFailedError: [Low badge should be visible for Orchid] 
+Expecting value to be true but was false
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at com.plants.qa.steps.PlantListSteps.badgeVisibleForPlant(PlantListSteps.java:165)
+	at ✽."Low" badge is visible near the quantity for "Orchid"(classpath:features/ui/user/plant_list_user.feature:66)
+&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mbadge is styled distinctly with red or orange color&amp#27;[0m                       &amp#27;[90m# com.plants.qa.steps.PlantListSteps.badgeStyledDistinctly()&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mbadge text reads &amp#27;[0m&amp#27;[36m&amp#27;[1m"Low"&amp#27;[0m                                                    &amp#27;[90m# com.plants.qa.steps.PlantListSteps.badgeTextReads(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Verify that User cannot see &quot;Low&quot; badge for plants with quantity &gt;= 5" classname="Plant List - User Search and Filter" time="1.421">
+    <system-out><![CDATA[
+@ui @user @TC_PLT_UI_USER_01 @FR-PLT-02 @TC_PLT_UI_USER_07 @FR-PLT-05
+Scenario: Verify that User cannot see "Low" badge for plants with quantity >= 5 &amp#27;[90m# features/ui/user/plant_list_user.feature:71&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32muser is logged in&amp#27;[0m                                                       &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser is on Plant List page&amp#27;[0m                                                &amp#27;[90m# com.plants.qa.steps.LoginSteps.userIsOnPlantListPage()&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mplant &amp#27;[0m&amp#27;[32m&amp#27;[1m"Bamboo"&amp#27;[0m&amp#27;[32m exists with Quantity &amp#27;[0m&amp#27;[32m&amp#27;[1m"15"&amp#27;[0m                                &amp#27;[90m# com.plants.qa.steps.PlantListPreconditionSteps.plantExistsWithQuantity(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32m&amp#27;[0m&amp#27;[32m&amp#27;[1m"Low"&amp#27;[0m&amp#27;[32m badge is NOT visible for &amp#27;[0m&amp#27;[32m&amp#27;[1m"Bamboo"&amp#27;[0m                                  &amp#27;[90m# com.plants.qa.steps.PlantListSteps.badgeNotVisibleForPlant(java.lang.String,java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+</testsuite>
